@@ -1,0 +1,227 @@
+﻿@page
+@model little_share_fe.Pages.User.ProfileModel
+@{
+    ViewData["Title"] = "Tài khoản";
+    var apiUrl = Model.Configuration["ApiSettings:BaseUrl"];
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4"><i class="fas fa-user-circle text-primary"></i> Tài khoản của tôi</h2>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <i class="fas fa-check-circle"></i> @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            <i class="fas fa-exclamation-circle"></i> @TempData["ErrorMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <div class="row">
+        <div class="col-md-4 mb-4">
+            <div class="card text-center">
+                <div class="card-body">
+                    <!-- Avatar Section -->
+                    <div class="position-relative d-inline-block mb-3">
+                        @if (!string.IsNullOrEmpty(Model.Profile.ProfileImage))
+                        {
+                            <!-- ✅ FIX: Thêm API URL vào đường dẫn ảnh -->
+                            <img src="@(apiUrl)@Model.Profile.ProfileImage"
+                                 class="rounded-circle border border-3 border-primary"
+                                 style="width: 120px; height: 120px; object-fit: cover;"
+                                 alt="Avatar" id="avatarPreview">
+                        }
+                        else
+                        {
+                            <i class="fas fa-user-circle fa-5x text-primary" id="defaultAvatar"></i>
+                            <img src="#"
+                                 class="rounded-circle border border-3 border-primary d-none"
+                                 style="width: 120px; height: 120px; object-fit: cover;"
+                                 alt="Avatar" id="avatarPreview">
+                        }
+
+                        <!-- Upload Button Overlay -->
+                        <button type="button"
+                                class="btn btn-primary btn-sm position-absolute bottom-0 end-0 rounded-circle p-2"
+                                style="width: 35px; height: 35px;"
+                                onclick="document.getElementById('avatarInput').click()">
+                            <i class="fas fa-camera"></i>
+                        </button>
+                    </div>
+
+                    <h4>@Model.Profile.FullName</h4>
+                    <p class="text-muted">@Model.Profile.Email</p>
+                    <hr>
+                    <div class="d-grid gap-2">
+                        <div class="btn btn-outline-primary">
+                            <i class="fas fa-coins"></i> @Model.Profile.Points điểm
+                        </div>
+                        <div class="btn btn-outline-success">
+                            <i class="fas fa-hands-helping"></i> @Model.Profile.CampaignsJoined chiến dịch
+                        </div>
+                        <div class="btn btn-outline-warning">
+                            <i class="fas fa-donate"></i> @Model.Profile.DonationsCount quyên góp
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0"><i class="fas fa-edit"></i> Chỉnh sửa thông tin</h5>
+                </div>
+                <div class="card-body">
+                    <form method="post" enctype="multipart/form-data">
+                        <!-- Hidden Avatar Input -->
+                        <input type="file"
+                               id="avatarInput"
+                               name="AvatarFile"
+                               accept="image/*"
+                               style="display: none;"
+                               onchange="previewAvatar(this)">
+
+                        <div class="mb-3">
+                            <label asp-for="Input.FullName" class="form-label">Họ và tên</label>
+                            <input asp-for="Input.FullName" class="form-control" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" value="@Model.Profile.Email" disabled />
+                            <small class="text-muted">Email không thể thay đổi</small>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Input.PhoneNumber" class="form-label">Số điện thoại</label>
+                            <input asp-for="Input.PhoneNumber" class="form-control" />
+                        </div>
+
+                        <!-- Avatar Upload Section -->
+                        <div class="mb-3">
+                            <label class="form-label">Ảnh đại diện</label>
+                            <div class="d-flex align-items-center gap-3">
+                                <button type="button"
+                                        class="btn btn-outline-primary"
+                                        onclick="document.getElementById('avatarInput').click()">
+                                    <i class="fas fa-upload"></i> Chọn ảnh
+                                </button>
+                                <span id="fileName" class="text-muted">Chưa chọn file</span>
+                                <button type="button"
+                                        class="btn btn-outline-danger btn-sm"
+                                        onclick="removeAvatar()"
+                                        id="removeBtn"
+                                        style="display: none;">
+                                    <i class="fas fa-trash"></i> Xóa
+                                </button>
+                            </div>
+                            <small class="text-muted">Chấp nhận: JPG, PNG, GIF. Tối đa 5MB.</small>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-save"></i> Lưu thay đổi
+                        </button>
+                        <a href="/Logout" class="btn btn-danger float-end">
+                            <i class="fas fa-sign-out-alt"></i> Đăng xuất
+                        </a>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript for Avatar Preview -->
+<script>
+    function previewAvatar(input) {
+        const file = input.files[0];
+        const preview = document.getElementById('avatarPreview');
+        const defaultAvatar = document.getElementById('defaultAvatar');
+        const fileName = document.getElementById('fileName');
+        const removeBtn = document.getElementById('removeBtn');
+
+        if (file) {
+            // Validate file type
+            const allowedTypes = ['image/jpeg', 'image/jpg', 'image/png', 'image/gif'];
+            if (!allowedTypes.includes(file.type)) {
+                alert('Chỉ chấp nhận file ảnh (JPG, PNG, GIF)');
+                input.value = '';
+                return;
+            }
+
+            // Validate file size (5MB)
+            if (file.size > 5 * 1024 * 1024) {
+                alert('Kích thước file không được vượt quá 5MB');
+                input.value = '';
+                return;
+            }
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                preview.src = e.target.result;
+                preview.classList.remove('d-none');
+                if (defaultAvatar) {
+                    defaultAvatar.style.display = 'none';
+                }
+                fileName.textContent = file.name;
+                removeBtn.style.display = 'inline-block';
+            };
+            reader.readAsDataURL(file);
+        }
+    }
+
+    function removeAvatar() {
+        const input = document.getElementById('avatarInput');
+        const preview = document.getElementById('avatarPreview');
+        const defaultAvatar = document.getElementById('defaultAvatar');
+        const fileName = document.getElementById('fileName');
+        const removeBtn = document.getElementById('removeBtn');
+
+        input.value = '';
+        preview.classList.add('d-none');
+        if (defaultAvatar) {
+            defaultAvatar.style.display = 'block';
+        }
+        fileName.textContent = 'Chưa chọn file';
+        removeBtn.style.display = 'none';
+    }
+
+    // Initialize on page load
+    document.addEventListener('DOMContentLoaded', function() {
+        const avatarInput = document.getElementById('avatarInput');
+        const fileName = document.getElementById('fileName');
+        const removeBtn = document.getElementById('removeBtn');
+
+        if (avatarInput.files && avatarInput.files[0]) {
+            fileName.textContent = avatarInput.files[0].name;
+            removeBtn.style.display = 'inline-block';
+        }
+    });
+</script>
+
+<style>
+    .position-relative .btn {
+        box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    }
+
+        .position-relative .btn:hover {
+            transform: scale(1.1);
+            transition: transform 0.2s ease;
+        }
+
+    #avatarPreview {
+        transition: all 0.3s ease;
+    }
+
+        #avatarPreview:hover {
+            transform: scale(1.05);
+        }
+</style>

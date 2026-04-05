@@ -1,0 +1,127 @@
+@page
+@model little_share_fe.Pages.Organization.ReportPdfModel
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Báo cáo tài chính - @Model.Detail?.CampaignName</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 40px;
+            line-height: 1.6;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            color: #0066cc;
+            margin-bottom: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #0066cc;
+            color: white;
+        }
+        .summary {
+            background-color: #f0f8ff;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 4px solid #0066cc;
+        }
+        .footer {
+            margin-top: 50px;
+            text-align: center;
+            color: #666;
+        }
+        @@media print {
+            button {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    @if (Model.Detail != null)
+    {
+        <div class="header">
+            <h1>BÁO CÁO TÀI CHÍNH CHIẾN DỊCH</h1>
+            <h2>@Model.Detail.CampaignName</h2>
+            <p>Danh mục: @Model.Detail.CampaignCategory</p>
+        </div>
+
+        <div class="summary">
+            <h3>Tổng quan</h3>
+            <p><strong>Thời gian:</strong> @Model.Detail.CampaignStartDate.ToString("dd/MM/yyyy") - @Model.Detail.CampaignEndDate.ToString("dd/MM/yyyy")</p>
+            <p><strong>Tổng chi tiêu:</strong> @Model.Detail.TotalExpense.ToString("N0") VNĐ</p>
+            <p><strong>Số tình nguyện viên:</strong> @Model.Detail.VolunteersCount người</p>
+            <p><strong>Điểm trung bình:</strong> @Model.Detail.AveragePoints điểm/người</p>
+        </div>
+
+        @if (!string.IsNullOrEmpty(Model.Detail.Description))
+        {
+            <h3>Mô tả</h3>
+            <p>@Model.Detail.Description</p>
+        }
+
+        @if (Model.Detail.Expenses != null && Model.Detail.Expenses.Any())
+        {
+            <h3>Chi tiết chi tiêu</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>STT</th>
+                        <th>Danh mục</th>
+                        <th>Mô tả</th>
+                        <th style="text-align: right;">Số tiền (VNĐ)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @{int stt = 1;}
+                    @foreach (var expense in Model.Detail.Expenses)
+                    {
+                        <tr>
+                            <td>@stt</td>
+                            <td>@expense.Category</td>
+                            <td>@expense.Description</td>
+                            <td style="text-align: right;">@expense.Amount.ToString("N0")</td>
+                        </tr>
+                        stt++;
+                    }
+                    <tr>
+                        <td colspan="3" style="text-align: right;"><strong>Tổng cộng:</strong></td>
+                        <td style="text-align: right;"><strong>@Model.Detail.TotalExpense.ToString("N0")</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        }
+
+        <div class="footer">
+            <p>Báo cáo được tạo ngày: @DateTime.Now.ToString("dd/MM/yyyy HH:mm")</p>
+            <p>Hệ thống Quản lý Thiện Nguyện</p>
+        </div>
+
+        <div style="text-align: center; margin: 20px;">
+            <button onclick="window.print()" style="padding: 10px 20px; font-size: 16px; cursor: pointer;">
+                In báo cáo
+            </button>
+        </div>
+    }
+</body>
+</html>

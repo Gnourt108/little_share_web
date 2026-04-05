@@ -1,0 +1,302 @@
+﻿@page
+@model little_share_fe.Pages.Organization.EditRewardModel
+@{
+    ViewData["Title"] = "Chỉnh sửa quà tặng";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <!-- Header -->
+            <div class="d-flex align-items-center mb-4">
+                <a asp-page="Rewards" class="btn btn-outline-secondary me-3">
+                    <i class="fas fa-arrow-left"></i> Quay lại
+                </a>
+                <h2 class="mb-0">
+                    <i class="fas fa-edit text-primary"></i> Chỉnh sửa quà tặng
+                </h2>
+            </div>
+
+            @if (TempData["ErrorMessage"] != null)
+            {
+                <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                    <i class="fas fa-exclamation-circle"></i> @TempData["ErrorMessage"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            }
+
+            <!-- Main Card -->
+            <div class="card shadow-sm">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0">
+                        <i class="fas fa-gift"></i> Thông tin quà tặng
+                    </h5>
+                </div>
+                <div class="card-body p-4">
+                    <form method="post" enctype="multipart/form-data">
+                        <!-- Image Preview -->
+                        <div class="text-center mb-4">
+                            <img id="imagePreview"
+                                 src="@Model.Input.ImageUrl"
+                                 class="img-thumbnail"
+                                 style="max-width: 300px; max-height: 300px; object-fit: cover;"
+                                 onerror="this.src='https://via.placeholder.com/300x300?text=No+Image'"
+                                 alt="Preview">
+                            <p class="text-muted small mt-2">Hình ảnh hiện tại</p>
+                        </div>
+
+                        <!-- Basic Information -->
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label asp-for="Input.Name" class="form-label fw-bold">
+                                    <i class="fas fa-tag text-primary"></i> Tên quà tặng
+                                    <span class="text-danger">*</span>
+                                </label>
+                                <input asp-for="Input.Name"
+                                       class="form-control form-control-lg"
+                                       placeholder="VD: Gấu bông Teddy"
+                                       required>
+                                <span asp-validation-for="Input.Name" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-6">
+                                <label asp-for="Input.Category" class="form-label fw-bold">
+                                    <i class="fas fa-folder text-warning"></i> Danh mục
+                                    <span class="text-danger">*</span>
+                                </label>
+                                <select asp-for="Input.Category" class="form-select form-select-lg" required>
+                                    <option value="">-- Chọn danh mục --</option>
+                                    <option value="Đồ lưu niệm">🎁 Đồ lưu niệm</option>
+                                    <option value="Voucher">🎟️ Voucher</option>
+                                    <option value="Đồ dùng">🛍️ Đồ dùng</option>
+                                    <option value="Đồ ăn">🍔 Đồ ăn</option>
+                                    <option value="Thời trang">👕 Thời trang</option>
+                                    <option value="Khác">📦 Khác</option>
+                                </select>
+                                <span asp-validation-for="Input.Category" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <!-- Points and Quantity -->
+                        <div class="row mb-3">
+                            <div class="col-md-4">
+                                <label asp-for="Input.PointsCost" class="form-label fw-bold">
+                                    <i class="fas fa-coins text-success"></i> Điểm đổi
+                                    <span class="text-danger">*</span>
+                                </label>
+                                <div class="input-group input-group-lg">
+                                    <input asp-for="Input.PointsCost"
+                                           type="number"
+                                           class="form-control"
+                                           min="1"
+                                           placeholder="100"
+                                           required>
+                                    <span class="input-group-text">điểm</span>
+                                </div>
+                                <span asp-validation-for="Input.PointsCost" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-4">
+                                <label asp-for="Input.TotalQuantity" class="form-label fw-bold">
+                                    <i class="fas fa-boxes text-info"></i> Tổng số lượng
+                                    <span class="text-danger">*</span>
+                                </label>
+                                <input asp-for="Input.TotalQuantity"
+                                       type="number"
+                                       class="form-control form-control-lg"
+                                       min="1"
+                                       placeholder="50"
+                                       required>
+                                <span asp-validation-for="Input.TotalQuantity" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-4">
+                                <label asp-for="Input.RemainingQuantity" class="form-label fw-bold">
+                                    <i class="fas fa-box-open text-warning"></i> Còn lại
+                                    <span class="text-danger">*</span>
+                                </label>
+                                <input asp-for="Input.RemainingQuantity"
+                                       type="number"
+                                       class="form-control form-control-lg"
+                                       min="0"
+                                       placeholder="30"
+                                       required>
+                                <span asp-validation-for="Input.RemainingQuantity" class="text-danger small"></span>
+                                <small class="text-muted">Cập nhật số lượng còn lại</small>
+                            </div>
+                        </div>
+
+                        <!-- Upload Image File -->
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">
+                                <i class="fas fa-image text-danger"></i> Thay đổi ảnh quà tặng
+                            </label>
+                            <input asp-for="ImageFile"
+                                   type="file"
+                                   class="form-control form-control-lg"
+                                   id="imageFileInput"
+                                   accept="image/*">
+                            <small class="text-muted">
+                                Chọn ảnh mới từ máy tính (JPG, PNG, tối đa 5MB). Để trống nếu không muốn thay đổi.
+                            </small>
+
+                            <!-- Preview ảnh mới -->
+                            <div id="newImagePreview" class="mt-2" style="display: none;">
+                                <p class="mb-1 fw-bold text-success">
+                                    <i class="fas fa-arrow-right"></i> Ảnh mới sẽ thay thế:
+                                </p>
+                                <img id="newPreviewImg" src="" alt="New Preview"
+                                     class="img-thumbnail" style="max-height: 150px;">
+                            </div>
+                        </div>
+
+                        <!-- Hidden field to preserve old image URL -->
+                        <input type="hidden" asp-for="Input.ImageUrl" />
+
+                        <!-- Pickup Location -->
+                        <div class="mb-4">
+                            <label asp-for="Input.PickupLocation" class="form-label fw-bold">
+                                <i class="fas fa-map-marker-alt text-danger"></i> Địa điểm nhận quà
+                                <span class="text-danger">*</span>
+                            </label>
+                            <textarea asp-for="Input.PickupLocation"
+                                      class="form-control form-control-lg"
+                                      rows="2"
+                                      placeholder="VD: 123 Đường ABC, Quận 1, TP.HCM"
+                                      required></textarea>
+                            <span asp-validation-for="Input.PickupLocation" class="text-danger small"></span>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                            <a href="./Rewards" class="btn btn-secondary btn-lg">
+                                <i class="fas fa-times"></i> Hủy bỏ
+                            </a>
+                            <button type="submit" class="btn btn-primary btn-lg px-5">
+                                <i class="fas fa-save"></i> Lưu thay đổi
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Info Card -->
+            <div class="card mt-3 border-info">
+                <div class="card-body">
+                    <h6 class="card-title">
+                        <i class="fas fa-info-circle text-info"></i> Lưu ý khi chỉnh sửa
+                    </h6>
+                    <ul class="mb-0 small">
+                        <li>Số lượng còn lại phải nhỏ hơn hoặc bằng tổng số lượng</li>
+                        <li>Thay đổi điểm đổi sẽ không ảnh hưởng đến các đơn đã đổi trước đó</li>
+                        <li>Nếu giảm số lượng, đảm bảo số lượng còn lại đủ cho các đơn đang chờ</li>
+                        <li>Chỉ tải ảnh mới lên nếu muốn thay đổi, để trống để giữ ảnh cũ</li>
+                        <li>Hình ảnh nên có kích thước phù hợp (khuyến nghị: 800x800px)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        // Preview image file when selected
+        document.getElementById('imageFileInput').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            const newImagePreview = document.getElementById('newImagePreview');
+            const newPreviewImg = document.getElementById('newPreviewImg');
+
+            if (file) {
+                // Kiểm tra kích thước file (5MB)
+                if (file.size > 5 * 1024 * 1024) {
+                    alert('Kích thước ảnh không được vượt quá 5MB!');
+                    this.value = '';
+                    newImagePreview.style.display = 'none';
+                    return;
+                }
+
+                // Kiểm tra định dạng file
+                const allowedTypes = ['image/jpeg', 'image/jpg', 'image/png', 'image/gif'];
+                if (!allowedTypes.includes(file.type)) {
+                    alert('Chỉ chấp nhận file ảnh định dạng JPG, PNG, GIF!');
+                    this.value = '';
+                    newImagePreview.style.display = 'none';
+                    return;
+                }
+
+                // Hiển thị preview ảnh mới
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    newPreviewImg.src = e.target.result;
+                    newImagePreview.style.display = 'block';
+                };
+                reader.readAsDataURL(file);
+            } else {
+                newImagePreview.style.display = 'none';
+            }
+        });
+
+        // Validate remaining quantity
+        document.querySelector('form').addEventListener('submit', function(e) {
+            const totalQty = parseInt(document.querySelector('[name="Input.TotalQuantity"]').value);
+            const remainingQty = parseInt(document.querySelector('[name="Input.RemainingQuantity"]').value);
+
+            if (remainingQty > totalQty) {
+                e.preventDefault();
+                alert('Số lượng còn lại không được lớn hơn tổng số lượng!');
+                return false;
+            }
+        });
+
+        // Auto dismiss alerts
+        setTimeout(function() {
+            var alerts = document.querySelectorAll('.alert');
+            alerts.forEach(function(alert) {
+                var bsAlert = new bootstrap.Alert(alert);
+                bsAlert.close();
+            });
+        }, 5000);
+    </script>
+}
+
+<style>
+    .card {
+        border-radius: 15px;
+        overflow: hidden;
+    }
+
+    .card-header {
+        border-bottom: 3px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .form-control:focus, .form-select:focus {
+        border-color: #0d6efd;
+        box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+    }
+
+    .img-thumbnail {
+        border: 3px solid #dee2e6;
+        border-radius: 10px;
+        transition: transform 0.3s ease;
+    }
+
+        .img-thumbnail:hover {
+            transform: scale(1.05);
+        }
+
+    .btn-lg {
+        padding: 12px 30px;
+        font-weight: 600;
+    }
+
+    .input-group-text {
+        font-weight: 600;
+        background-color: #e9ecef;
+    }
+
+    #newImagePreview {
+        padding: 15px;
+        background-color: #f8f9fa;
+        border-radius: 10px;
+        border: 2px dashed #28a745;
+    }
+</style>

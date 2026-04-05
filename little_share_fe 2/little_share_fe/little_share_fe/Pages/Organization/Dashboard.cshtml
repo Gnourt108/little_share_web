@@ -1,0 +1,528 @@
+﻿@page
+@model little_share_fe.Pages.Organization.DashboardModel
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<style>
+    .dashboard-container {
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        min-height: 100vh;
+        padding: 2rem 0;
+        position: relative;
+        z-index: 1;
+    }
+
+    .page-header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        border-radius: 20px;
+        padding: 2rem;
+        margin-bottom: 2rem;
+        box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+        color: white;
+        position: relative;
+        overflow: hidden;
+        z-index: 1;
+    }
+
+        .page-header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: pulse 8s ease-in-out infinite;
+        }
+
+    @@keyframes pulse {
+        0%, 100%
+
+    {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    }
+
+    .stat-card {
+        border-radius: 20px;
+        border: none;
+        transition: all 0.3s ease;
+        overflow: hidden;
+        position: relative;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+
+        .stat-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+        }
+
+        .stat-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent 30%, rgba(255,255,255,0.1) 50%, transparent 70%);
+            transform: translateX(-100%);
+            transition: transform 0.6s;
+        }
+
+        .stat-card:hover::after {
+            transform: translateX(100%);
+        }
+
+    .gradient-purple {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+
+    .gradient-pink {
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    }
+
+    .gradient-blue {
+        background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    }
+
+    .gradient-green {
+        background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+    }
+
+    .quick-action-card {
+        background: white;
+        border-radius: 20px;
+        border: none;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        transition: all 0.3s ease;
+    }
+
+        .quick-action-card:hover {
+            box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+        }
+
+    .quick-action-btn {
+        border-radius: 15px;
+        padding: 1.5rem 1rem;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        border: 2px solid transparent;
+        position: relative;
+        overflow: hidden;
+    }
+
+        .quick-action-btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        .quick-action-btn:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        .quick-action-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+    .btn-action-1 {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+
+    .btn-action-2 {
+        background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+    }
+
+    .btn-action-3 {
+        background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    }
+
+    .btn-action-4 {
+        background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+    }
+
+    .btn-action-5 {
+        background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+    }
+
+    .btn-action-6 {
+        background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+        color: #333;
+    }
+
+    .campaign-card {
+        background: white;
+        border-radius: 20px;
+        border: none;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    }
+
+        .campaign-card .card-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 20px 20px 0 0 !important;
+            border: none;
+            padding: 1.5rem;
+        }
+
+    .table-hover tbody tr {
+        transition: all 0.3s ease;
+    }
+
+        .table-hover tbody tr:hover {
+            background: linear-gradient(90deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+            transform: scale(1.02);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+    .badge {
+        padding: 0.5rem 1rem;
+        border-radius: 10px;
+        font-weight: 600;
+    }
+
+    .progress {
+        border-radius: 10px;
+        overflow: hidden;
+        background: #e9ecef;
+    }
+
+    .progress-bar {
+        background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+        transition: width 0.6s ease;
+    }
+
+    .btn-group-sm .btn {
+        border-radius: 10px;
+        margin: 0 2px;
+        transition: all 0.3s ease;
+    }
+
+        .btn-group-sm .btn:hover {
+            transform: scale(1.1);
+        }
+
+    .empty-state {
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        border-radius: 20px;
+        padding: 3rem;
+    }
+
+        .empty-state i {
+            animation: float 3s ease-in-out infinite;
+        }
+
+    @@keyframes float {
+        0%, 100%
+
+    {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    }
+
+    .icon-wrapper {
+        animation: rotate 10s linear infinite;
+    }
+
+    @@keyframes rotate {
+        from
+
+    {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+    }
+</style>
+
+<div class="dashboard-container">
+    <div class="container-fluid">
+        <!-- Page Header -->
+        <div class="page-header">
+            <div class="row align-items-center position-relative">
+                <div class="col-12">
+                    <h1 class="mb-2">
+                        <i class="fas fa-chart-line me-2"></i>
+                        Dashboard Tổ chức
+                    </h1>
+                    <p class="mb-0 opacity-75" style="font-size: 1.1rem;">
+                        Tổng quan hoạt động thiện nguyện
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats Cards -->
+        <div class="row mb-4">
+            <div class="col-md-3 mb-3">
+                <div class="stat-card gradient-purple text-white">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h6 class="card-title mb-2 opacity-75">Tình nguyện viên</h6>
+                                <h1 class="mb-0 fw-bold">@Model.Stats.TotalVolunteers</h1>
+                            </div>
+                            <div class="icon-wrapper">
+                                <i class="fas fa-users fa-3x opacity-50"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <div class="stat-card gradient-pink text-white">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h6 class="card-title mb-2 opacity-75">Chiến dịch</h6>
+                                <h1 class="mb-0 fw-bold">@Model.Stats.TotalCampaigns</h1>
+                            </div>
+                            <div class="icon-wrapper">
+                                <i class="fas fa-tasks fa-3x opacity-50"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <div class="stat-card gradient-blue text-white">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h6 class="card-title mb-2 opacity-75">Nhà tài trợ</h6>
+                                <h1 class="mb-0 fw-bold">@Model.Stats.TotalSponsors</h1>
+                            </div>
+                            <div class="icon-wrapper">
+                                <i class="fas fa-handshake fa-3x opacity-50"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <div class="stat-card gradient-green text-white">
+                    <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h6 class="card-title mb-2 opacity-75">Điểm đã tặng</h6>
+                                <h1 class="mb-0 fw-bold">@Model.Stats.TotalPointsGiven</h1>
+                            </div>
+                            <div class="icon-wrapper">
+                                <i class="fas fa-coins fa-3x opacity-50"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="quick-action-card">
+                    <div class="card-body p-4">
+                        <h5 class="mb-4">
+                            <i class="fas fa-bolt text-warning me-2"></i>
+                            <span class="fw-bold">Thao tác nhanh</span>
+                        </h5>
+                        <div class="row g-3">
+                            <div class="col-md-2 col-6">
+                                <a href="/Organization/CreateCampaign" class="btn btn-action-1 text-white quick-action-btn w-100">
+                                    <i class="fas fa-plus-circle fa-2x mb-2"></i><br>
+                                    <span>Tạo chiến dịch</span>
+                                </a>
+                            </div>
+                            <div class="col-md-2 col-6">
+                                <a href="/Organization/Attendance" class="btn btn-action-2 text-white quick-action-btn w-100">
+                                    <i class="fas fa-clipboard-check fa-2x mb-2"></i><br>
+                                    <span>Điểm danh</span>
+                                </a>
+                            </div>
+                            <div class="col-md-2 col-6">
+                                <a href="/Organization/Reports" class="btn btn-action-3 text-white quick-action-btn w-100">
+                                    <i class="fas fa-file-alt fa-2x mb-2"></i><br>
+                                    <span>Báo cáo</span>
+                                </a>
+                            </div>
+                            <div class="col-md-2 col-6">
+                                <a href="/Organization/Rewards" class="btn btn-action-4 text-white quick-action-btn w-100">
+                                    <i class="fas fa-gift fa-2x mb-2"></i><br>
+                                    <span>Quà tặng</span>
+                                </a>
+                            </div>
+                            <div class="col-md-2 col-6">
+                                <a href="/Organization/Donations" class="btn btn-action-5 text-white quick-action-btn w-100">
+                                    <i class="fas fa-hand-holding-heart fa-2x mb-2"></i><br>
+                                    <span>Quyên góp</span>
+                                </a>
+                            </div>
+                            <div class="col-md-2 col-6">
+                                <a href="/Organization/Volunteers" class="btn btn-action-6 quick-action-btn w-100">
+                                    <i class="fas fa-users fa-2x mb-2"></i><br>
+                                    <span>TNV</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Campaigns List -->
+        <div class="row">
+            <div class="col-12">
+                <div class="campaign-card">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <h5 class="mb-0 fw-bold">
+                            <i class="fas fa-list me-2"></i>
+                            Chiến dịch của bạn
+                        </h5>
+                        <a href="/Organization/CreateCampaign" class="btn btn-light btn-sm">
+                            <i class="fas fa-plus me-1"></i> Tạo mới
+                        </a>
+                    </div>
+                    <div class="card-body p-4">
+                        @if (Model.Campaigns.Any())
+                        {
+                            <div class="table-responsive">
+                                <table class="table table-hover">
+                                    <thead>
+                                        <tr>
+                                            <th class="fw-bold">Tiêu đề</th>
+                                            <th class="fw-bold">Loại</th>
+                                            <th class="fw-bold">Trạng thái</th>
+                                            <th class="fw-bold">Thời gian</th>
+                                            <th class="fw-bold">TNV</th>
+                                            <th class="fw-bold">Tài trợ</th>
+                                            <th class="fw-bold">Hành động</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @foreach (var campaign in Model.Campaigns.OrderByDescending(c => c.CreatedAt))
+                                        {
+                                            <tr>
+                                                <td>
+                                                    <strong class="text-primary">@campaign.Title</strong><br>
+                                                    <small class="text-muted">
+                                                        <i class="fas fa-map-marker-alt"></i> @campaign.Location
+                                                    </small>
+                                                </td>
+                                                <td>
+                                                    <span class="badge bg-primary">@campaign.Category</span>
+                                                </td>
+                                                <td>
+                                                    @if (campaign.Status == "Upcoming")
+                                                    {
+                                                        <span class="badge bg-warning text-dark">
+                                                            <i class="fas fa-clock me-1"></i>Sắp diễn ra
+                                                        </span>
+                                                    }
+                                                    else if (campaign.Status == "Ongoing")
+                                                    {
+                                                        <span class="badge bg-success">
+                                                            <i class="fas fa-play me-1"></i>Đang diễn ra
+                                                        </span>
+                                                    }
+                                                    else
+                                                    {
+                                                        <span class="badge bg-secondary">
+                                                            <i class="fas fa-check me-1"></i>Đã kết thúc
+                                                        </span>
+                                                    }
+                                                </td>
+                                                <td>
+                                                    <small>
+                                                        <i class="fas fa-calendar me-1"></i>@campaign.StartDate.ToString("dd/MM/yyyy")<br>
+                                                        <i class="fas fa-clock me-1"></i>@campaign.StartDate.ToString("HH:mm")
+                                                    </small>
+                                                </td>
+                                                <td>
+                                                    <div class="progress" style="height: 25px;">
+                                                        <div class="progress-bar fw-bold" style="width: @((campaign.CurrentVolunteers * 100.0 / campaign.MaxVolunteers))%">
+                                                            @campaign.CurrentVolunteers/@campaign.MaxVolunteers
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    @if (!string.IsNullOrEmpty(campaign.SponsorName))
+                                                    {
+                                                        <span class="badge bg-success">
+                                                            <i class="fas fa-check-circle me-1"></i> Có
+                                                        </span>
+                                                    }
+                                                    else
+                                                    {
+                                                        <span class="badge bg-secondary">
+                                                            <i class="fas fa-times-circle me-1"></i> Không
+                                                        </span>
+                                                    }
+                                                </td>
+                                                <td>
+                                                    <div class="btn-group btn-group-sm">
+                                                        <a href="/Organization/CampaignDetail?id=@campaign.Id"
+                                                           class="btn btn-outline-primary" title="Chi tiết">
+                                                            <i class="fas fa-eye"></i>
+                                                        </a>
+                                                        <a href="/Organization/EditCampaign?id=@campaign.Id"
+                                                           class="btn btn-outline-secondary" title="Chỉnh sửa">
+                                                            <i class="fas fa-edit"></i>
+                                                        </a>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="empty-state text-center">
+                                <i class="fas fa-inbox fa-5x text-muted mb-4"></i>
+                                <h4 class="text-muted fw-bold mb-2">Chưa có chiến dịch nào</h4>
+                                <p class="text-muted mb-4">Tạo chiến dịch đầu tiên của bạn ngay bây giờ!</p>
+                                <a href="/Organization/CreateCampaign" class="btn btn-action-1 text-white btn-lg">
+                                    <i class="fas fa-plus-circle me-2"></i> Tạo chiến dịch mới
+                                </a>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        // Chart initialization can be added here
+        console.log('Dashboard loaded');
+    </script>
+}

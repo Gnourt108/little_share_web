@@ -1,0 +1,1130 @@
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\appsettings.Development.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\appsettings.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.staticwebassets.endpoints.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.exe
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.deps.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.runtimeconfig.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.pdb
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Azure.Core.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Azure.Identity.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Humanizer.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\System.CodeDom.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\System.Memory.Data.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.csproj.AssemblyReference.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.GeneratedMSBuildEditorConfig.editorconfig
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.AssemblyInfoInputs.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.AssemblyInfo.cs
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.csproj.CoreCompileInputs.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.MvcApplicationPartsAssemblyInfo.cs
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.MvcApplicationPartsAssemblyInfo.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.sourcelink.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\scopedcss\bundle\little_share_api.styles.css
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.development.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\little_s.3FD557CD.Up2Date
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\refint\little_share_api.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.pdb
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.genruntimeconfig.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_api\little_share_api\obj\Debug\net8.0\ref\little_share_api.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\appsettings.Development.json
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\appsettings.json
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.staticwebassets.endpoints.json
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.exe
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.deps.json
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.runtimeconfig.json
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.pdb
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Azure.Core.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Azure.Identity.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Humanizer.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Mono.TextTemplating.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.CodeDom.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Convention.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Hosting.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Runtime.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Drawing.Common.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Memory.Data.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Runtime.Caching.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Security.Permissions.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Windows.Extensions.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.csproj.AssemblyReference.cache
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rpswa.dswa.cache.json
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.GeneratedMSBuildEditorConfig.editorconfig
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.AssemblyInfoInputs.cache
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.AssemblyInfo.cs
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.csproj.CoreCompileInputs.cache
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.MvcApplicationPartsAssemblyInfo.cs
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.MvcApplicationPartsAssemblyInfo.cache
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.sourcelink.json
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rjimswa.dswa.cache.json
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\scopedcss\bundle\little_share_api.styles.css
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.json
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.development.json
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_s.3FD557CD.Up2Date
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\refint\little_share_api.dll
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.pdb
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.genruntimeconfig.cache
+F:\UTE\125\lt_webnangcao\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\ref\little_share_api.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\appsettings.Development.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\appsettings.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.staticwebassets.endpoints.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.exe
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.deps.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.runtimeconfig.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.pdb
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Azure.Core.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Azure.Identity.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Humanizer.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Mono.TextTemplating.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.CodeDom.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Convention.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Hosting.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Runtime.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Drawing.Common.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Memory.Data.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Runtime.Caching.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Security.Permissions.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Windows.Extensions.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.csproj.AssemblyReference.cache
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rpswa.dswa.cache.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.GeneratedMSBuildEditorConfig.editorconfig
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.AssemblyInfoInputs.cache
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.AssemblyInfo.cs
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.csproj.CoreCompileInputs.cache
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.MvcApplicationPartsAssemblyInfo.cs
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.MvcApplicationPartsAssemblyInfo.cache
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.sourcelink.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rjimswa.dswa.cache.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\scopedcss\bundle\little_share_api.styles.css
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.development.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_s.3FD557CD.Up2Date
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\refint\little_share_api.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.pdb
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.genruntimeconfig.cache
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\ref\little_share_api.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\appsettings.Development.json
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\appsettings.json
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.staticwebassets.endpoints.json
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.exe
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.deps.json
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.runtimeconfig.json
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.pdb
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Azure.Core.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Azure.Identity.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Humanizer.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.CodeDom.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.csproj.AssemblyReference.cache
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.GeneratedMSBuildEditorConfig.editorconfig
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.AssemblyInfoInputs.cache
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.AssemblyInfo.cs
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.csproj.CoreCompileInputs.cache
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.MvcApplicationPartsAssemblyInfo.cs
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.MvcApplicationPartsAssemblyInfo.cache
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.sourcelink.json
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\scopedcss\bundle\little_share_api.styles.css
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.json
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.development.json
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_s.3FD557CD.Up2Date
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\refint\little_share_api.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.pdb
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.genruntimeconfig.cache
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\ref\little_share_api.dll
+D:\Download\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\appsettings.Development.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.staticwebassets.endpoints.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\appsettings.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.exe
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.deps.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.runtimeconfig.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.pdb
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Azure.Core.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Azure.Identity.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Humanizer.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Mono.TextTemplating.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.CodeDom.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Convention.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Hosting.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Runtime.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Drawing.Common.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Memory.Data.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Runtime.Caching.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Security.Permissions.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Windows.Extensions.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.csproj.AssemblyReference.cache
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rpswa.dswa.cache.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.GeneratedMSBuildEditorConfig.editorconfig
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.AssemblyInfoInputs.cache
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.AssemblyInfo.cs
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.csproj.CoreCompileInputs.cache
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.MvcApplicationPartsAssemblyInfo.cs
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.MvcApplicationPartsAssemblyInfo.cache
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.sourcelink.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rjimswa.dswa.cache.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\scopedcss\bundle\little_share_api.styles.css
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.development.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_s.3FD557CD.Up2Date
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\refint\little_share_api.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.pdb
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.genruntimeconfig.cache
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\ref\little_share_api.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\appsettings.Development.json
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\appsettings.json
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.exe
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.deps.json
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.runtimeconfig.json
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.pdb
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Azure.Core.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Azure.Identity.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Humanizer.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.CodeDom.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Memory.Data.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.csproj.AssemblyReference.cache
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.GeneratedMSBuildEditorConfig.editorconfig
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.AssemblyInfoInputs.cache
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.AssemblyInfo.cs
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.csproj.CoreCompileInputs.cache
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.MvcApplicationPartsAssemblyInfo.cs
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.MvcApplicationPartsAssemblyInfo.cache
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.sourcelink.json
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.json
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.development.json
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets\msbuild.little_share_api.Microsoft.AspNetCore.StaticWebAssets.props
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets\msbuild.build.little_share_api.props
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.little_share_api.props
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.little_share_api.props
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.pack.json
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\scopedcss\bundle\little_share_api.styles.css
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_s.3FD557CD.Up2Date
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\refint\little_share_api.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.pdb
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.genruntimeconfig.cache
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\ref\little_share_api.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\appsettings.Development.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\appsettings.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.staticwebassets.endpoints.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.exe
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.deps.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.runtimeconfig.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.pdb
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Azure.Core.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Azure.Identity.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Humanizer.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.CodeDom.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Memory.Data.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.csproj.AssemblyReference.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.GeneratedMSBuildEditorConfig.editorconfig
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.AssemblyInfoInputs.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.AssemblyInfo.cs
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.csproj.CoreCompileInputs.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.MvcApplicationPartsAssemblyInfo.cs
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.MvcApplicationPartsAssemblyInfo.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.sourcelink.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\scopedcss\bundle\little_share_api.styles.css
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.development.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\swae.build.ex.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_s.3FD557CD.Up2Date
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\refint\little_share_api.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.pdb
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.genruntimeconfig.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\ref\little_share_api.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.staticwebassets.runtime.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.staticwebassets.runtime.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\appsettings.Development.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\appsettings.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.staticwebassets.runtime.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.staticwebassets.endpoints.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.exe
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.deps.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.runtimeconfig.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\little_share_api.pdb
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Azure.Core.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Azure.Identity.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Humanizer.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.CodeDom.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Memory.Data.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.csproj.AssemblyReference.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.GeneratedMSBuildEditorConfig.editorconfig
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.AssemblyInfoInputs.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.AssemblyInfo.cs
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.csproj.CoreCompileInputs.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.MvcApplicationPartsAssemblyInfo.cs
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.MvcApplicationPartsAssemblyInfo.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.sourcelink.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\scopedcss\bundle\little_share_api.styles.css
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.development.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\swae.build.ex.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_s.3FD557CD.Up2Date
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\refint\little_share_api.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.pdb
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\little_share_api.genruntimeconfig.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_api 3\little_share_api\little_share_api\obj\Debug\net8.0\ref\little_share_api.dll

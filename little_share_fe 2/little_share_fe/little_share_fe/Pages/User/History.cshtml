@@ -1,0 +1,65 @@
+﻿@page
+@model little_share_fe.Pages.User.HistoryModel
+@{
+    ViewData["Title"] = "Lịch sử";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4"><i class="fas fa-history text-info"></i> Lịch sử tham gia</h2>
+
+    <div class="card mb-4">
+        <div class="card-body bg-info text-white text-center">
+            <h3>Tổng điểm đã tích lũy</h3>
+            <div class="display-4 fw-bold">@Model.TotalPoints điểm</div>
+        </div>
+    </div>
+
+    @if (!Model.Histories.Any())
+    {
+        <div class="text-center py-5">
+            <i class="fas fa-inbox fa-4x text-muted mb-3"></i>
+            <h4 class="text-muted">Chưa có lịch sử tham gia</h4>
+            <a href="/User/Home" class="btn btn-primary mt-3">Tham gia chiến dịch</a>
+        </div>
+    }
+    else
+    {
+        <div class="timeline">
+            @foreach (var item in Model.Histories.OrderByDescending(h => h.Date))
+            {
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <div class="row align-items-center">
+                            <div class="col-md-2 text-center">
+                                <div class="badge bg-success p-3">
+                                    <i class="fas fa-check-circle fa-2x"></i>
+                                </div>
+                            </div>
+                            <div class="col-md-7">
+                                <h5 class="mb-1">@item.CampaignTitle</h5>
+                                <p class="mb-1 text-muted">
+                                    <i class="fas fa-user-tag"></i> @item.RoleName |
+                                    <i class="fas fa-calendar"></i> @item.Date.ToString("dd/MM/yyyy") |
+                                    <i class="fas fa-clock"></i> @item.Shift
+                                </p>
+                                <p class="mb-0 text-muted">
+                                    <i class="fas fa-map-marker-alt"></i> @item.Location
+                                </p>
+                            </div>
+                            <div class="col-md-3 text-center">
+                                <div class="badge bg-warning text-dark fs-4 p-3 mb-2">
+                                    <i class="fas fa-coins"></i> +@item.Points
+                                </div>
+                                <div>
+                                    <a href="/User/HistoryDetail?id=@item.Id" class="btn btn-sm btn-primary">
+                                        <i class="fas fa-eye"></i> Xem chi tiết
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

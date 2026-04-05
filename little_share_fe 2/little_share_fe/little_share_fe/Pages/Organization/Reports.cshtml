@@ -1,0 +1,254 @@
+﻿@page
+@model little_share_fe.Pages.Organization.ReportsModel
+@{
+    ViewData["Title"] = "Báo cáo tài chính";
+}
+
+@if (!string.IsNullOrEmpty(Model.ErrorMessage))
+{
+    <div class="alert alert-danger alert-dismissible fade show">
+        <i class="fas fa-exclamation-circle"></i> @Model.ErrorMessage
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+@if (!string.IsNullOrEmpty(Model.SuccessMessage))
+{
+    <div class="alert alert-success alert-dismissible fade show">
+        <i class="fas fa-check-circle"></i> @Model.SuccessMessage
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+<div class="container-fluid mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2><i class="fas fa-file-alt text-info"></i> Báo cáo tài chính</h2>
+            <p class="text-muted">Quản lý báo cáo chi tiêu các chiến dịch</p>
+        </div>
+        
+    </div>
+
+    <!-- Reports List -->
+    <div class="row">
+        @foreach (var report in Model.Reports)
+        {
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-header bg-info text-white">
+                        <h5 class="mb-0">@report.CampaignName</h5>
+                        <small><span class="badge bg-white text-dark">@report.CampaignCategory</span></small>
+                    </div>
+                    <div class="card-body">
+                        <div class="row text-center mb-3">
+                            <div class="col-6 border-end">
+                                <h4 class="text-danger mb-0">@report.TotalExpense.ToString("N0") đ</h4>
+                                <small class="text-muted">Tổng chi tiêu</small>
+                            </div>
+                            <div class="col-6">
+                                <h4 class="text-primary mb-0">@report.VolunteersCount</h4>
+                                <small class="text-muted">TNV tham gia</small>
+                            </div>
+                        </div>
+                        <div class="text-center mb-3">
+                            <span class="badge bg-warning text-dark">
+                                Điểm TB: @report.AveragePoints điểm/người
+                            </span>
+                        </div>
+                        <small class="text-muted">
+                            <i class="fas fa-clock"></i> Cập nhật: @report.LastUpdated.ToString("dd/MM/yyyy HH:mm")
+                        </small>
+                    </div>
+                    <div class="card-footer bg-light">
+                    <div class="btn-group w-100">
+                        <a href="/Organization/ReportDetail?id=@report.Id" class="btn btn-outline-primary">
+                            <i class="fas fa-eye"></i> Chi tiết
+                        </a>
+                        <a href="/Organization/ReportPdf?id=@report.Id" target="_blank" class="btn btn-outline-success">
+                            <i class="fas fa-file-pdf"></i> Xuất PDF
+                        </a>
+                        <form method="post" asp-page-handler="Delete" asp-route-id="@report.Id" 
+                            onsubmit="return confirm('Bạn có chắc chắn muốn xóa báo cáo này?');" 
+                            style="display: inline;">
+                            <button type="submit" class="btn btn-outline-danger">
+                                <i class="fas fa-trash"></i> Xóa
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+<!-- Create Report Modal -->
+<div class="modal fade" id="createReportModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <form method="post">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title"><i class="fas fa-plus-circle"></i> Tạo báo cáo mới</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label asp-for="Input.CampaignId" class="form-label">Chọn chiến dịch</label>
+                        <select asp-for="Input.CampaignId" asp-items="Model.CampaignOptions" class="form-select" required>
+                            <option value="">-- Chọn chiến dịch --</option>
+                        </select>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="Input.TotalExpense" class="form-label">Tổng chi tiêu (VNĐ)</label>
+                            <input asp-for="Input.TotalExpense" type="number" class="form-control" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="Input.VolunteersCount" class="form-label">Số lượng TNV</label>
+                            <input asp-for="Input.VolunteersCount" type="number" class="form-control" required>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label asp-for="Input.AveragePoints" class="form-label">Điểm trung bình/người</label>
+                        <input asp-for="Input.AveragePoints" type="number" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label asp-for="Input.Description" class="form-label">Mô tả</label>
+                        <textarea asp-for="Input.Description" class="form-control" rows="3"></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-save"></i> Lưu báo cáo
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- Thống kê theo tháng -->
+<div class="card mb-4">
+    <div class="card-header bg-primary text-white">
+        <h5><i class="fas fa-chart-bar"></i> Thống kê chiến dịch theo tháng</h5>
+    </div>
+    <div class="card-body">
+        <!-- Filter năm -->
+        <form method="get" class="mb-3">
+            <div class="row">
+                <div class="col-md-3">
+                    <select name="SelectedYear" class="form-select" onchange="this.form.submit()">
+                        @if (Model.Statistics?.AvailableYears != null && Model.Statistics.AvailableYears.Any())
+                        {
+                            @foreach (var year in Model.Statistics.AvailableYears)
+                            {
+                                <option value="@year" selected="@(Model.SelectedYear == year)">
+                                    Năm @year
+                                </option>
+                            }
+                        }
+                        else
+                        {
+                            @for (int year = DateTime.Now.Year + 1; year >= DateTime.Now.Year - 5; year--)
+                            {
+                                <option value="@year" selected="@(Model.SelectedYear == year)">
+                                    Năm @year
+                                </option>
+                            }
+                        }
+                    </select>
+
+                </div>
+                <div class="col-md-9">
+                    <div class="alert alert-info mb-0">
+                        <i class="fas fa-info-circle"></i>
+                        Tổng số chiến dịch năm @Model.SelectedYear: 
+                        <strong>@(Model.Statistics?.TotalCampaigns ?? 0) chiến dịch</strong>
+                    </div>
+                </div>
+            </div>
+        </form>
+
+        <!-- Biểu đồ -->
+        @if (Model.Statistics != null && Model.Statistics.MonthlyData.Any())
+        {
+            <canvas id="monthlyChart" style="max-height: 400px;"></canvas>
+        }
+        else
+        {
+            <div class="text-center text-muted py-5">
+                <i class="fas fa-chart-bar fa-3x mb-3"></i>
+                <p>Chưa có dữ liệu thống kê cho năm @Model.SelectedYear</p>
+            </div>
+        }
+    </div>
+</div>
+
+
+@section Styles {
+    <style>
+        .modal {
+            z-index: 1055 !important;
+        }
+        .modal-backdrop {
+            z-index: 1050 !important;
+        }
+    </style>
+}
+
+@section Scripts {
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    @if (Model.Statistics != null && Model.Statistics.MonthlyData.Any())
+    {
+        <script>
+            const ctx = document.getElementById('monthlyChart');
+            
+            const data = {
+                labels: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.Statistics.MonthlyData.Select(m => m.MonthName))),
+                datasets: [{
+                    label: 'Số lượng chiến dịch',
+                    data: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.Statistics.MonthlyData.Select(m => m.Count))),
+                    backgroundColor: 'rgba(54, 162, 235, 0.5)',
+                    borderColor: 'rgba(54, 162, 235, 1)',
+                    borderWidth: 2,
+                    borderRadius: 5
+                }]
+            };
+            
+            new Chart(ctx, {
+                type: 'bar', // Có thể đổi thành 'line' nếu muốn biểu đồ đường
+                data: data,
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: true,
+                    plugins: {
+                        legend: {
+                            display: true,
+                            position: 'top'
+                        },
+                        title: {
+                            display: true,
+                            text: 'Thống kê chiến dịch theo tháng - Năm @Model.SelectedYear',
+                            font: {
+                                size: 16
+                            }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            ticks: {
+                                stepSize: 1
+                            }
+                        }
+                    }
+                }
+            });
+        </script>
+    }
+}
+

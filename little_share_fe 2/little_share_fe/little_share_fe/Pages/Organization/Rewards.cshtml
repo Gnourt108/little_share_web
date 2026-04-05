@@ -1,0 +1,340 @@
+﻿@page
+@model little_share_fe.Pages.Organization.RewardsManagementModel
+@{
+    ViewData["Title"] = "Quản lý quà tặng";
+}
+
+<div class="container-fluid mt-4">
+    <h2 class="mb-4">
+        <i class="fas fa-gift text-warning"></i> Quản lý quà tặng
+    </h2>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <i class="fas fa-check-circle"></i> @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            <i class="fas fa-exclamation-circle"></i> @TempData["ErrorMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <!-- Stats -->
+    <div class="row mb-4">
+        <div class="col-md-4">
+            <div class="card bg-primary text-white">
+                <div class="card-body text-center">
+                    <h2 class="display-6">@Model.Rewards.Count</h2>
+                    <small>Tổng số quà</small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card bg-success text-white">
+                <div class="card-body text-center">
+                    <h2 class="display-6">@Model.Orders.Count(o => o.Status == "Collected")</h2>
+                    <small>Đã trao</small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card bg-warning text-dark">
+                <div class="card-body text-center">
+                    <h2 class="display-6">@Model.Orders.Count(o => o.Status == "Pending")</h2>
+                    <small>Chờ duyệt</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add/Edit Reward Form -->
+    <div class="card mb-4">
+        <div class="card-header bg-primary text-white">
+            <h5 class="mb-0">
+                <i class="fas fa-@(Model.EditingRewardId.HasValue ? "edit" : "plus-circle")"></i>
+                @(Model.EditingRewardId.HasValue ? "Chỉnh sửa quà tặng" : "Thêm quà tặng mới")
+            </h5>
+        </div>
+        <div class="card-body">
+            <form method="post" enctype="multipart/form-data">
+                <input type="hidden" asp-for="EditingRewardId" />
+                <div class="row">
+                    <div class="col-md-4">
+                        <label asp-for="Input.Name" class="form-label">Tên quà</label>
+                        <input asp-for="Input.Name" class="form-control" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label asp-for="Input.Category" class="form-label">Danh mục</label>
+                        <select asp-for="Input.Category" class="form-select" required>
+                            <option value="">-- Chọn --</option>
+                            <option value="Đồ lưu niệm">Đồ lưu niệm</option>
+                            <option value="Voucher">Voucher</option>
+                            <option value="Đồ dùng">Đồ dùng</option>
+                        </select>
+                    </div>
+                    <div class="col-md-2">
+                        <label asp-for="Input.PointsCost" class="form-label">Điểm đổi</label>
+                        <input asp-for="Input.PointsCost" type="number" class="form-control" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label asp-for="Input.TotalQuantity" class="form-label">Số lượng</label>
+                        <input asp-for="Input.TotalQuantity" type="number" class="form-control" required>
+                    </div>
+                </div>
+                <div class="row mt-3">
+                    <div class="col-md-6">
+                        <label class="form-label">
+                            <i class="fas fa-image"></i> Ảnh quà tặng *
+                        </label>
+                        <input asp-for="ImageFile" type="file" class="form-control"
+                               accept="image/*" id="imageInput" required="@(!Model.EditingRewardId.HasValue)">
+                        <small class="text-muted">Chọn ảnh từ máy tính (JPG, PNG, tối đa 5MB)</small>
+
+                        @if (Model.EditingRewardId.HasValue && !string.IsNullOrEmpty(Model.Input.ImageUrl))
+                        {
+                            <div class="mt-2">
+                                <img src="@Model.Input.ImageUrl" alt="Current image"
+                                     class="img-thumbnail" style="max-height: 100px;">
+                                <small class="d-block text-muted">Ảnh hiện tại (để trống nếu không thay đổi)</small>
+                            </div>
+                        }
+
+                        <!-- Preview ảnh mới -->
+                        <div id="imagePreview" class="mt-2" style="display: none;">
+                            <img id="previewImg" src="" alt="Preview"
+                                 class="img-thumbnail" style="max-height: 100px;">
+                            <small class="d-block text-muted">Ảnh mới</small>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <label asp-for="Input.PickupLocation" class="form-label">Địa điểm nhận</label>
+                        <input asp-for="Input.PickupLocation" class="form-control" required>
+                    </div>
+                </div>
+                <div class="mt-3">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-@(Model.EditingRewardId.HasValue ? "save" : "plus")"></i>
+                        @(Model.EditingRewardId.HasValue ? "Cập nhật" : "Thêm quà tặng")
+                    </button>
+                    @if (Model.EditingRewardId.HasValue)
+                    {
+                        <a asp-page="RewardsManagement" class="btn btn-secondary">
+                            <i class="fas fa-times"></i> Hủy
+                        </a>
+                    }
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Rewards List -->
+    <div class="card mb-4">
+        <div class="card-header bg-info text-white">
+            <h5 class="mb-0"><i class="fas fa-list"></i> Danh sách quà tặng</h5>
+        </div>
+        <div class="card-body">
+            @if (Model.Rewards.Count == 0)
+            {
+                <div class="alert alert-info">
+                    <i class="fas fa-info-circle"></i> Chưa có quà tặng nào. Hãy thêm quà tặng mới!
+                </div>
+            }
+            else
+            {
+                <div class="row">
+                    @foreach (var reward in Model.Rewards)
+                    {
+                        <div class="col-md-4 mb-3">
+                            <div class="card h-100">
+                                <img src="@reward.ImageUrl" class="card-img-top" style="height: 200px; object-fit: cover;"
+                                     onerror="this.src='https://via.placeholder.com/300x200?text=No+Image'">
+                                <div class="card-body">
+                                    <h6 class="card-title">@reward.Name</h6>
+                                    <p class="mb-1"><span class="badge bg-info">@reward.Category</span></p>
+                                    <p class="mb-1"><strong>Điểm:</strong> @reward.PointsCost</p>
+                                    <p class="mb-1"><strong>Còn lại:</strong> @reward.RemainingQuantity/@reward.TotalQuantity</p>
+                                    <p class="mb-2 small text-muted">
+                                        <i class="fas fa-map-marker-alt"></i> @reward.PickupLocation
+                                    </p>
+                                    <div class="btn-group w-100" role="group">
+                                        <a asp-page="EditReward" asp-route-id="@reward.Id"
+                                           class="btn btn-warning btn-sm">
+                                            <i class="fas fa-edit"></i> Sửa
+                                        </a>
+                                        <button type="button" class="btn btn-danger btn-sm"
+                                                onclick="deleteReward(@reward.Id, '@reward.Name')">
+                                            <i class="fas fa-trash"></i> Xóa
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+        </div>
+    </div>
+
+    <!-- Exchange Orders -->
+    <div class="card">
+        <div class="card-header bg-warning text-dark">
+            <h5 class="mb-0"><i class="fas fa-exchange-alt"></i> Đơn đổi quà</h5>
+        </div>
+        <div class="card-body">
+            @if (Model.Orders.Count == 0)
+            {
+                <div class="alert alert-info">
+                    <i class="fas fa-info-circle"></i> Chưa có đơn đổi quà nào.
+                </div>
+            }
+            else
+            {
+                <div class="table-responsive">
+                    <table class="table table-hover">
+                        <thead>
+                            <tr>
+                                <th>Người nhận</th>
+                                <th>Quà tặng</th>
+                                <th>Mã QR</th>
+                                <th>Điểm</th>
+                                <th>Ngày đổi</th>
+                                <th>Trạng thái</th>
+                                <th>Hành động</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var order in Model.Orders.OrderByDescending(o => o.ExchangedAt))
+                            {
+                                <tr>
+                                    <td><strong>@order.UserName</strong></td>
+                                    <td>@order.RewardName</td>
+                                    <td><code>@order.QRCode</code></td>
+                                    <td>@order.PointsUsed</td>
+                                    <td>@order.ExchangedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                                    <td>
+                                        @if (order.Status == "Pending")
+                                        {
+                                            <span class="badge bg-warning">Chờ duyệt</span>
+                                        }
+                                        else if (order.Status == "Approved")
+                                        {
+                                            <span class="badge bg-info">Đã duyệt</span>
+                                        }
+                                        else if (order.Status == "Collected")
+                                        {
+                                            <span class="badge bg-success">Đã trao</span>
+                                        }
+                                        else if (order.Status == "Rejected")
+                                        {
+                                            <span class="badge bg-danger">Đã từ chối</span>
+                                        }
+                                    </td>
+                                    <td>
+                                        @if (order.Status == "Pending")
+                                        {
+                                            <div class="btn-group">
+                                                <form method="post" asp-page-handler="ApproveExchange" class="d-inline">
+                                                    <input type="hidden" name="exchangeId" value="@order.Id" />
+                                                    <button type="submit" class="btn btn-success btn-sm"
+                                                            onclick="return confirm('Duyệt đơn đổi quà cho @order.UserName?')">
+                                                        <i class="fas fa-check"></i> Duyệt
+                                                    </button>
+                                                </form>
+                                                <form method="post" asp-page-handler="RejectExchange" class="d-inline">
+                                                    <input type="hidden" name="exchangeId" value="@order.Id" />
+                                                    <button type="submit" class="btn btn-danger btn-sm"
+                                                            onclick="return confirm('Từ chối đơn đổi quà?')">
+                                                        <i class="fas fa-times"></i> Từ chối
+                                                    </button>
+                                                </form>
+                                            </div>
+                                        }
+                                        else if (order.Status == "Approved")
+                                        {
+                                            <form method="post" asp-page-handler="ConfirmExchange" class="d-inline">
+                                                <input type="hidden" name="qrCode" value="@order.QRCode" />
+                                                <button type="submit" class="btn btn-primary btn-sm"
+                                                        onclick="return confirm('Xác nhận đã trao quà cho @order.UserName?')">
+                                                    <i class="fas fa-gift"></i> Trao quà
+                                                </button>
+                                            </form>
+                                        }
+                                        else if (order.Status == "Collected")
+                                        {
+                                            <span class="badge bg-success"><i class="fas fa-check-circle"></i> Hoàn tất</span>
+                                        }
+                                        else if (order.Status == "Rejected")
+                                        {
+                                            <span class="badge bg-danger"><i class="fas fa-ban"></i> Đã từ chối</span>
+                                        }
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+<!-- Delete Confirmation Form -->
+<form id="deleteForm" method="post" asp-page-handler="Delete" style="display: none;">
+    <input type="hidden" id="deleteRewardId" name="rewardId" />
+</form>
+
+@section Scripts {
+    <script>
+        function deleteReward(id, name) {
+            if (confirm(`Bạn có chắc chắn muốn xóa quà "${name}"?\n\nLưu ý: Không thể xóa quà có đơn đổi đang chờ duyệt.`)) {
+                document.getElementById('deleteRewardId').value = id;
+                document.getElementById('deleteForm').submit();
+            }
+        }
+
+        // Preview ảnh khi chọn file
+        const imageInput = document.getElementById('imageInput');
+        const imagePreview = document.getElementById('imagePreview');
+        const previewImg = document.getElementById('previewImg');
+
+        if (imageInput) {
+            imageInput.addEventListener('change', function(e) {
+                const file = e.target.files[0];
+                if (file) {
+                    // Kiểm tra kích thước file (5MB)
+                    if (file.size > 5 * 1024 * 1024) {
+                        alert('Kích thước ảnh không được vượt quá 5MB!');
+                        this.value = '';
+                        imagePreview.style.display = 'none';
+                        return;
+                    }
+
+                    // Hiển thị preview
+                    const reader = new FileReader();
+                    reader.onload = function(e) {
+                        previewImg.src = e.target.result;
+                        imagePreview.style.display = 'block';
+                    };
+                    reader.readAsDataURL(file);
+                } else {
+                    imagePreview.style.display = 'none';
+                }
+            });
+        }
+
+        // Auto dismiss alerts after 5 seconds
+        setTimeout(function() {
+            var alerts = document.querySelectorAll('.alert');
+            alerts.forEach(function(alert) {
+                var bsAlert = new bootstrap.Alert(alert);
+                bsAlert.close();
+            });
+        }, 5000);
+    </script>
+}

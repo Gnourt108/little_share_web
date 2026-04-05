@@ -1,0 +1,354 @@
+﻿@page
+@model little_share_fe.Pages.User.MyRewardsModel
+@{
+    ViewData["Title"] = "Quà của tôi";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2><i class="fas fa-gift text-warning"></i> Quà của tôi</h2>
+        <div>
+            <a href="/User/Rewards" class="btn btn-primary me-2">
+                <i class="fas fa-shopping-cart"></i> Đổi quà mới
+            </a>
+            <a href="/User/Home" class="btn btn-outline-secondary">
+                <i class="fas fa-arrow-left"></i> Về trang chủ
+            </a>
+        </div>
+    </div>
+
+    <!-- Statistics -->
+    <div class="row mb-4">
+        <div class="col-md-3">
+            <div class="card bg-warning text-dark">
+                <div class="card-body text-center">
+                    <i class="fas fa-clock fa-2x mb-2"></i>
+                    <h3 class="mb-0">@Model.PendingExchanges.Count</h3>
+                    <small>Chờ duyệt</small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-info text-white">
+                <div class="card-body text-center">
+                    <i class="fas fa-check-circle fa-2x mb-2"></i>
+                    <h3 class="mb-0">@Model.ApprovedExchanges.Count</h3>
+                    <small>Đã duyệt</small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-success text-white">
+                <div class="card-body text-center">
+                    <i class="fas fa-gift fa-2x mb-2"></i>
+                    <h3 class="mb-0">@Model.CollectedExchanges.Count</h3>
+                    <small>Đã nhận</small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-danger text-white">
+                <div class="card-body text-center">
+                    <i class="fas fa-times-circle fa-2x mb-2"></i>
+                    <h3 class="mb-0">@Model.RejectedExchanges.Count</h3>
+                    <small>Bị từ chối</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @if (!Model.PendingExchanges.Any() && !Model.ApprovedExchanges.Any() && !Model.CollectedExchanges.Any() && !Model.RejectedExchanges.Any())
+    {
+        <div class="text-center py-5">
+            <i class="fas fa-gift fa-4x text-muted mb-3"></i>
+            <h4 class="text-muted">Chưa có lịch sử đổi quà</h4>
+            <p class="text-muted">Hãy tích lũy điểm và đổi quà ngay!</p>
+            <a href="/User/Rewards" class="btn btn-primary mt-3">
+                <i class="fas fa-shopping-cart"></i> Đổi quà ngay
+            </a>
+        </div>
+    }
+    else
+    {
+        <!-- Pending -->
+        @if (Model.PendingExchanges.Any())
+        {
+            <div class="mb-5">
+                <h4 class="mb-3">
+                    <span class="badge bg-warning text-dark">@Model.PendingExchanges.Count</span>
+                    Đang chờ duyệt
+                </h4>
+                <div class="row">
+                    @foreach (var exchange in Model.PendingExchanges)
+                    {
+                        <div class="col-md-6 mb-4">
+                            <div class="card border-warning">
+                                <div class="row g-0">
+                                    <div class="col-4">
+                                        <img src="@exchange.RewardImage" class="img-fluid h-100" style="object-fit: cover;" alt="@exchange.RewardName">
+                                    </div>
+                                    <div class="col-8">
+                                        <div class="card-body">
+                                            <h5 class="card-title">@exchange.RewardName</h5>
+                                            <div class="alert alert-warning py-2">
+                                                <i class="fas fa-hourglass-half"></i> Đang chờ tổ chức duyệt
+                                            </div>
+                                            <p class="mb-1">
+                                                <strong><i class="fas fa-coins"></i> Điểm:</strong>
+                                                <span class="badge bg-warning text-dark">@exchange.PointsUsed</span>
+                                            </p>
+                                            <p class="mb-1">
+                                                <strong><i class="fas fa-map-marker-alt"></i> Nhận tại:</strong>
+                                                @exchange.PickupLocation
+                                            </p>
+                                            <p class="mb-1">
+                                                <strong><i class="fas fa-building"></i> Tổ chức:</strong>
+                                                @exchange.OrganizationName
+                                            </p>
+                                            <p class="small text-muted mb-0">
+                                                <i class="fas fa-clock"></i> @exchange.ExchangedAt.ToString("dd/MM/yyyy HH:mm")
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        }
+
+        <!-- Approved -->
+        @if (Model.ApprovedExchanges.Any())
+        {
+            <div class="mb-5">
+                <h4 class="mb-3">
+                    <span class="badge bg-info">@Model.ApprovedExchanges.Count</span>
+                    Đã duyệt - Sẵn sàng nhận
+                </h4>
+                <div class="row">
+                    @foreach (var exchange in Model.ApprovedExchanges)
+                    {
+                        <div class="col-md-6 mb-4">
+                            <div class="card border-info">
+                                <div class="row g-0">
+                                    <div class="col-4">
+                                        <img src="@exchange.RewardImage" class="img-fluid h-100" style="object-fit: cover;" alt="@exchange.RewardName">
+                                    </div>
+                                    <div class="col-8">
+                                        <div class="card-body">
+                                            <h5 class="card-title">@exchange.RewardName</h5>
+                                            <div class="alert alert-success py-2">
+                                                <i class="fas fa-check-circle"></i> Đã được phê duyệt!
+                                            </div>
+                                            <p class="mb-1">
+                                                <strong><i class="fas fa-coins"></i> Đã dùng:</strong>
+                                                <span class="badge bg-danger">-@exchange.PointsUsed điểm</span>
+                                            </p>
+                                            <p class="mb-2">
+                                                <strong><i class="fas fa-map-marker-alt"></i> Nhận tại:</strong>
+                                                @exchange.PickupLocation
+                                            </p>
+                                            <button type="button"
+                                                    class="btn btn-info w-100"
+                                                    onclick="showQR('@exchange.QRCode', '@exchange.RewardName', '@exchange.PickupLocation')"
+                                                    data-bs-toggle="modal"
+                                                    data-bs-target="#qrModal">
+                                                <i class="fas fa-qrcode"></i> Xem mã QR nhận quà
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        }
+
+        <!-- Collected -->
+        @if (Model.CollectedExchanges.Any())
+        {
+            <div class="mb-5">
+                <h4 class="mb-3">
+                    <span class="badge bg-success">@Model.CollectedExchanges.Count</span>
+                    Đã nhận
+                </h4>
+                <div class="row">
+                    @foreach (var exchange in Model.CollectedExchanges)
+                    {
+                        <div class="col-md-6 mb-4">
+                            <div class="card border-success">
+                                <div class="row g-0">
+                                    <div class="col-4">
+                                        <img src="@exchange.RewardImage" class="img-fluid h-100" style="object-fit: cover;" alt="@exchange.RewardName">
+                                    </div>
+                                    <div class="col-8">
+                                        <div class="card-body">
+                                            <h5 class="card-title">@exchange.RewardName</h5>
+                                            <span class="badge bg-success mb-2">
+                                                <i class="fas fa-check"></i> Đã nhận
+                                            </span>
+                                            <p class="mb-1">
+                                                <strong><i class="fas fa-coins"></i> Đã dùng:</strong>
+                                                <span class="badge bg-secondary">@exchange.PointsUsed điểm</span>
+                                            </p>
+                                            <p class="mb-1">
+                                                <strong><i class="fas fa-calendar-check"></i> Nhận lúc:</strong>
+                                                @exchange.CollectedAt?.ToString("dd/MM/yyyy HH:mm")
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        }
+
+        <!-- Rejected -->
+        @if (Model.RejectedExchanges.Any())
+        {
+            <div class="mb-5">
+                <h4 class="mb-3">
+                    <span class="badge bg-danger">@Model.RejectedExchanges.Count</span>
+                    Bị từ chối
+                </h4>
+                <div class="row">
+                    @foreach (var exchange in Model.RejectedExchanges)
+                    {
+                        <div class="col-md-6 mb-4">
+                            <div class="card border-danger">
+                                <div class="row g-0">
+                                    <div class="col-4">
+                                        <img src="@exchange.RewardImage" class="img-fluid h-100" style="object-fit: cover;" alt="@exchange.RewardName">
+                                    </div>
+                                    <div class="col-8">
+                                        <div class="card-body">
+                                            <h5 class="card-title">@exchange.RewardName</h5>
+                                            <div class="alert alert-danger py-2">
+                                                <i class="fas fa-times-circle"></i> Yêu cầu bị từ chối
+                                            </div>
+                                            <p class="mb-1">
+                                                <strong><i class="fas fa-coins"></i> Điểm:</strong>
+                                                <span class="badge bg-secondary">@exchange.PointsUsed</span>
+                                            </p>
+                                            <p class="small text-muted mb-2">
+                                                <i class="fas fa-clock"></i> @exchange.ExchangedAt.ToString("dd/MM/yyyy HH:mm")
+                                            </p>
+                                            <a href="/User/Rewards" class="btn btn-outline-primary w-100">
+                                                <i class="fas fa-redo"></i> Đổi quà khác
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        }
+    }
+</div>
+
+<!-- QR Code Modal -->
+<div class="modal fade" id="qrModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header bg-info text-white">
+                <h5 class="modal-title"><i class="fas fa-qrcode"></i> Mã QR nhận quà</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body text-center">
+                <h6 class="mb-3" id="rewardName"></h6>
+                <div class="p-3 bg-light rounded mb-3">
+                    <canvas id="qrCanvas" style="max-width: 100%;"></canvas>
+                </div>
+                <div class="mb-3">
+                    <p class="fw-bold mb-2">Mã của bạn:</p>
+                    <code class="fs-6 user-select-all p-2 bg-light rounded d-block" id="qrText"></code>
+                    <button class="btn btn-sm btn-outline-primary mt-2" onclick="copyQR()">
+                        <i class="fas fa-copy"></i> Copy mã
+                    </button>
+                </div>
+                <div class="alert alert-info">
+                    <strong><i class="fas fa-map-marker-alt"></i> Địa điểm nhận:</strong>
+                    <p class="mb-0" id="pickupLocation"></p>
+                </div>
+                <p class="small text-muted">
+                    <i class="fas fa-info-circle"></i>
+                    Xuất trình mã QR này để nhận quà
+                </p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+                <button type="button" class="btn btn-primary" onclick="downloadQR()">
+                    <i class="fas fa-download"></i> Tải về
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script>
+        let currentQR = '';
+        let currentRewardName = '';
+
+        function showQR(qrCode, rewardName, location) {
+            currentQR = qrCode;
+            currentRewardName = rewardName;
+
+            document.getElementById('rewardName').textContent = rewardName;
+            document.getElementById('qrText').textContent = qrCode;
+            document.getElementById('pickupLocation').textContent = location;
+
+            // Clear previous QR
+            const canvas = document.getElementById('qrCanvas');
+            const ctx = canvas.getContext('2d');
+            canvas.width = 300;
+            canvas.height = 300;
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            // Generate QR
+            const tempDiv = document.createElement('div');
+            const qr = new QRCode(tempDiv, {
+                text: qrCode,
+                width: 300,
+                height: 300,
+                correctLevel: QRCode.CorrectLevel.H
+            });
+
+            setTimeout(() => {
+                const img = tempDiv.querySelector('img');
+                if (img) {
+                    ctx.drawImage(img, 0, 0);
+                }
+            }, 100);
+        }
+
+        function copyQR() {
+            const text = document.getElementById('qrText').textContent;
+            navigator.clipboard.writeText(text).then(() => {
+                const btn = event.target.closest('button');
+                const orig = btn.innerHTML;
+                btn.innerHTML = '<i class="fas fa-check"></i> Đã copy!';
+                btn.classList.add('btn-success');
+                setTimeout(() => {
+                    btn.innerHTML = orig;
+                    btn.classList.remove('btn-success');
+                }, 2000);
+            });
+        }
+
+        function downloadQR() {
+            const canvas = document.getElementById('qrCanvas');
+            const link = document.createElement('a');
+            link.download = `QR_${currentRewardName.replace(/\s+/g, '_')}.png`;
+            link.href = canvas.toDataURL();
+            link.click();
+        }
+    </script>
+}

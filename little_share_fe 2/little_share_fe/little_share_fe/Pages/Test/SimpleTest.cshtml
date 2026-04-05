@@ -1,0 +1,50 @@
+@page
+@{
+    ViewData["Title"] = "Test Điểm Danh";
+    Layout = "_Layout";
+}
+
+<div class="container mt-4">
+    <h2>Test Chức Năng Điểm Danh</h2>
+    
+    <div class="alert alert-info">
+        <h5>Hướng dẫn:</h5>
+        <ol>
+            <li>Truy cập: <code>/Public/ConfirmAttendance?QRCode=YOUR_QR_CODE</code></li>
+            <li>Hoặc truy cập: <code>/Organization/Attendance</code> để điểm danh thủ công</li>
+        </ol>
+    </div>
+
+    <div class="card">
+        <div class="card-header">
+            <h5>Thông tin chức năng đã cập nhật:</h5>
+        </div>
+        <div class="card-body">
+            <ul>
+                <li>✅ API trả về thông tin ảnh và tên tình nguyện viên</li>
+                <li>✅ Trang ConfirmAttendance hiển thị ảnh đại diện</li>
+                <li>✅ Trang Attendance của Organization hiển thị ảnh trong danh sách</li>
+                <li>✅ Fallback sang icon mặc định khi không có ảnh</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="card mt-3">
+        <div class="card-header">
+            <h5>Cấu trúc dữ liệu:</h5>
+        </div>
+        <div class="card-body">
+            <h6>AttendanceResultDto (API Response):</h6>
+            <pre><code>{
+  "success": true,
+  "volunteerName": "Tên tình nguyện viên",
+  "volunteerImage": "URL ảnh đại diện",
+  "volunteerId": 123,
+  "pointsAdded": 50,
+  "totalPoints": 150,
+  "message": "Điểm danh thành công!",
+  "attendanceTime": "2024-12-14T10:30:00"
+}</code></pre>
+        </div>
+    </div>
+</div>

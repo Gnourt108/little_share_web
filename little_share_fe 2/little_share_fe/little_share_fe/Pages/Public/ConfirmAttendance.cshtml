@@ -1,0 +1,272 @@
+﻿@page
+@model little_share_fe.Pages.Public.ConfirmAttendanceModel
+@{
+    ViewData["Title"] = "Xác nhận điểm danh";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .card {
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .status-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+
+        .btn-submit {
+            position: relative;
+        }
+
+            .btn-submit:disabled {
+                cursor: not-allowed;
+            }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-5">
+                @if (Model.Registration == null)
+                {
+                    <div class="card">
+                        <div class="card-body text-center py-5">
+                            <i class="fas fa-exclamation-triangle text-danger status-icon"></i>
+                            <h3 class="mb-3">Mã QR không hợp lệ</h3>
+                            <p class="text-muted mb-4">
+                                Không tìm thấy thông tin đăng ký với mã QR này.
+                                Vui lòng kiểm tra lại hoặc liên hệ ban tổ chức.
+                            </p>
+                            <a href="/" class="btn btn-primary">
+                                <i class="fas fa-home"></i> Về trang chủ
+                            </a>
+                        </div>
+                    </div>
+                }
+                else if (Model.Registration.Status != "Approved")
+                {
+                    <div class="card">
+                        <div class="card-body text-center py-5">
+                            <i class="fas fa-clock text-warning status-icon"></i>
+                            <h3 class="mb-3">Chưa được phê duyệt</h3>
+                            <p class="text-muted mb-4">
+                                Đăng ký của bạn đang trong trạng thái: <strong>@Model.Registration.Status</strong><br>
+                                Vui lòng chờ tổ chức phê duyệt trước khi điểm danh.
+                            </p>
+                            <div class="alert alert-info text-start">
+                                <strong>Thông tin đăng ký:</strong><br>
+                                <small>
+                                    Tình nguyện viên: @Model.Registration.VolunteerName<br>
+                                    Chiến dịch: @Model.Registration.CampaignTitle<br>
+                                    Vai trò: @Model.Registration.RoleName
+                                </small>
+                            </div>
+                        </div>
+                    </div>
+                }
+                else if (Model.Registration.IsAttended)
+                {
+                    <div class="card">
+                        <div class="card-body text-center py-5">
+                            <i class="fas fa-check-double text-success status-icon"></i>
+                            <h3 class="mb-3">Đã điểm danh</h3>
+                            <p class="text-muted mb-4">
+                                Bạn đã điểm danh thành công trước đó.
+                            </p>
+                            <div class="alert alert-success text-start">
+                                <div class="row align-items-center mb-2">
+                                    <div class="col-auto">
+                                        @if (!string.IsNullOrEmpty(Model.Registration.VolunteerImage))
+                                        {
+                                            <img src="@Model.Registration.VolunteerImage"
+                                                 alt="Ảnh @Model.Registration.VolunteerName"
+                                                 class="rounded-circle border border-2 border-success"
+                                                 style="width: 60px; height: 60px; object-fit: cover;">
+                                        }
+                                        else
+                                        {
+                                            <div class="rounded-circle bg-success text-white d-flex align-items-center justify-content-center border border-2 border-success"
+                                                 style="width: 60px; height: 60px; font-size: 1.5rem;">
+                                                <i class="fas fa-user"></i>
+                                            </div>
+                                        }
+                                    </div>
+                                    <div class="col">
+                                        <strong><i class="fas fa-check-circle"></i> @Model.Registration.VolunteerName</strong>
+                                    </div>
+                                </div>
+                                <hr>
+                                <small>
+                                    <strong>Chiến dịch:</strong> @Model.Registration.CampaignTitle<br>
+                                    <strong>Vai trò:</strong> @Model.Registration.RoleName<br>
+                                    <strong>Ca làm việc:</strong> @Model.Registration.Shift<br>
+                                    <strong>Thời gian điểm danh:</strong> @Model.Registration.AttendanceTime?.ToString("dd/MM/yyyy HH:mm")
+                                </small>
+                            </div>
+                        </div>
+                    </div>
+                }
+                else
+                {
+                    <div class="card">
+                        <div class="card-header bg-primary text-white text-center py-3">
+                            <h4 class="mb-0">
+                                <i class="fas fa-qrcode"></i> Xác nhận điểm danh
+                            </h4>
+                        </div>
+                        <div class="card-body py-4">
+                            @if (Model.ShowSuccess)
+                            {
+                                <div class="text-center mb-4">
+                                    <i class="fas fa-check-circle text-success status-icon"></i>
+                                    <h3 class="text-success mb-3">Điểm danh thành công!</h3>
+
+                                    <div class="row align-items-center justify-content-center mb-3">
+                                        <div class="col-auto">
+                                            @if (!string.IsNullOrEmpty(Model.Registration.VolunteerImage))
+                                            {
+                                                <img src="@Model.Registration.VolunteerImage"
+                                                     alt="Ảnh @Model.Registration.VolunteerName"
+                                                     class="rounded-circle border border-3 border-success"
+                                                     style="width: 100px; height: 100px; object-fit: cover;">
+                                            }
+                                            else
+                                            {
+                                                <div class="rounded-circle bg-success text-white d-flex align-items-center justify-content-center border border-3 border-success"
+                                                     style="width: 100px; height: 100px; font-size: 2.5rem;">
+                                                    <i class="fas fa-user"></i>
+                                                </div>
+                                            }
+                                        </div>
+                                        <div class="col-auto">
+                                            <h4 class="text-success mb-1">@Model.Registration.VolunteerName</h4>
+                                            <p class="text-muted mb-0">Tình nguyện viên</p>
+                                            <small class="text-success">
+                                                <i class="fas fa-clock"></i> @DateTime.Now.ToString("dd/MM/yyyy HH:mm")
+                                            </small>
+                                        </div>
+                                    </div>
+
+                                    <div class="alert alert-success">
+                                        <i class="fas fa-coins"></i>
+                                        Bạn đã được cộng <strong>@Model.PointsAdded điểm</strong>
+                                    </div>
+                                </div>
+                            }
+
+                            <div class="alert alert-light border">
+                                <h5 class="alert-heading">
+                                    <i class="fas fa-clipboard-check"></i> Thông tin điểm danh
+                                </h5>
+                                <hr>
+                                <div class="row align-items-center mb-3">
+                                    <div class="col-auto">
+                                        @if (!string.IsNullOrEmpty(Model.Registration.VolunteerImage))
+                                        {
+                                            <img src="@Model.Registration.VolunteerImage"
+                                                 alt="Ảnh @Model.Registration.VolunteerName"
+                                                 class="rounded-circle border border-2 border-primary"
+                                                 style="width: 80px; height: 80px; object-fit: cover;">
+                                        }
+                                        else
+                                        {
+                                            <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center border border-2 border-primary"
+                                                 style="width: 80px; height: 80px; font-size: 2rem;">
+                                                <i class="fas fa-user"></i>
+                                            </div>
+                                        }
+                                    </div>
+                                    <div class="col">
+                                        <p class="mb-1">
+                                            <strong>Họ tên:</strong>
+                                        </p>
+                                        <p class="text-primary fs-5 fw-bold mb-0">@Model.Registration.VolunteerName</p>
+                                    </div>
+                                </div>
+                                <p class="mb-2">
+                                    <strong>Chiến dịch:</strong> @Model.Registration.CampaignTitle
+                                </p>
+                                <p class="mb-2">
+                                    <strong>Vai trò:</strong>
+                                    <span class="badge bg-primary">@Model.Registration.RoleName</span>
+                                </p>
+                                <p class="mb-2">
+                                    <strong>Ngày tham gia:</strong> @Model.Registration.SelectedDate.ToString("dd/MM/yyyy")
+                                </p>
+                                <p class="mb-2">
+                                    <strong>Ca làm việc:</strong> @Model.Registration.Shift
+                                </p>
+                                @if (!string.IsNullOrEmpty(Model.Registration.Notes))
+                                {
+                                    <p class="mb-0">
+                                        <strong>Ghi chú:</strong> @Model.Registration.Notes
+                                    </p>
+                                }
+                            </div>
+
+                            @if (!Model.ShowSuccess)
+                            {
+                                <form method="post">
+                                    <!-- ✅ Giữ QRCode trong query string -->
+                                    <div class="d-grid gap-2">
+                                        <button type="submit" class="btn btn-success btn-lg btn-submit" id="submitBtn">
+                                            <i class="fas fa-check"></i> Xác nhận điểm danh
+                                        </button>
+                                        <p class="text-muted text-center small mb-0">
+                                            <i class="fas fa-info-circle"></i>
+                                            Nhấn nút để xác nhận bạn đã có mặt tại sự kiện
+                                        </p>
+                                    </div>
+                                </form>
+                            }
+                            else
+                            {
+                                <div class="d-grid">
+                                    <a href="/" class="btn btn-primary">
+                                        <i class="fas fa-home"></i> Về trang chủ
+                                    </a>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // ✅ Simple form submit handler
+        const submitBtn = document.getElementById('submitBtn');
+
+        if (submitBtn) {
+            submitBtn.closest('form')?.addEventListener('submit', function() {
+                console.log('📝 Form submitting...');
+
+                // Disable button to prevent double click
+                submitBtn.disabled = true;
+                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Đang xử lý...';
+            });
+        }
+    </script>
+</body>
+</html>

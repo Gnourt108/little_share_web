@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\little_share_fe.props" />
+</Project>

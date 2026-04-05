@@ -1,0 +1,90 @@
+﻿@page
+@model little_share_fe.Pages.Organization.VolunteersModel
+@inject IConfiguration Configuration
+@{
+    ViewData["Title"] = "Tình nguyện viên";
+    var apiUrl = Configuration["ApiSettings:BaseUrl"];
+}
+
+<div class="container-fluid mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="mb-0">
+            <i class="fas fa-users text-primary"></i> Quản lý tình nguyện viên
+        </h2>
+        <div class="badge bg-primary fs-5">
+            <i class="fas fa-user-check"></i> Tổng: @Model.TotalVolunteers tình nguyện viên
+        </div>
+    </div>
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            <i class="fas fa-exclamation-circle"></i> @TempData["ErrorMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    @if (Model.Volunteers.Count == 0)
+    {
+        <div class="alert alert-info text-center py-5">
+            <i class="fas fa-users fa-3x mb-3 d-block"></i>
+            <h4>Chưa có tình nguyện viên nào đăng ký</h4>
+            <p class="text-muted">Khi có người đăng ký tài khoản tình nguyện viên, họ sẽ xuất hiện ở đây</p>
+        </div>
+    }
+    else
+    {
+        <div class="row">
+            @foreach (var volunteer in Model.Volunteers)
+            {
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            @if (!string.IsNullOrEmpty(volunteer.ProfileImage))
+                            {
+                                <img src="@(apiUrl)@volunteer.ProfileImage"
+                                     class="rounded-circle mb-3 border border-3 border-primary"
+                                     style="width: 100px; height: 100px; object-fit: cover;"
+                                     alt="@volunteer.FullName"
+                                     onerror="this.onerror=null; this.style.display='none'; this.nextElementSibling.style.display='inline-flex';">
+                                <div class="rounded-circle bg-primary text-white d-none align-items-center justify-content-center mb-3"
+                                     style="width: 100px; height: 100px; font-size: 2.5rem;">
+                                    @volunteer.FullName.Substring(0, 1).ToUpper()
+                                </div>
+                            }
+                            else
+                            {
+                                <div class="rounded-circle bg-primary text-white d-inline-flex align-items-center justify-content-center mb-3"
+                                     style="width: 100px; height: 100px; font-size: 2.5rem;">
+                                    @volunteer.FullName.Substring(0, 1).ToUpper()
+                                </div>
+                            }
+                            <h5 class="card-title">@volunteer.FullName</h5>
+                            <p class="text-muted mb-1">
+                                <i class="fas fa-envelope"></i> @volunteer.Email
+                            </p>
+                            <p class="text-muted mb-2">
+                                <i class="fas fa-phone"></i> @volunteer.PhoneNumber
+                            </p>
+                            <p class="text-muted mb-3">
+                                <small><i class="fas fa-calendar-plus"></i> Tham gia: @volunteer.CreatedAt.ToString("dd/MM/yyyy")</small>
+                            </p>
+                            <div class="row text-center">
+                                <div class="col-6">
+                                    <div class="border-end">
+                                        <h4 class="text-warning mb-0">@volunteer.Points</h4>
+                                        <small class="text-muted">Điểm</small>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <h4 class="text-primary mb-0">@volunteer.CampaignsJoined</h4>
+                                    <small class="text-muted">Chiến dịch</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

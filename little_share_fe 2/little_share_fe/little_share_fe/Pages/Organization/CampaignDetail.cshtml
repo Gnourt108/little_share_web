@@ -1,0 +1,414 @@
+﻿@page
+@model little_share_fe.Pages.Organization.CampaignDetailModel
+@inject IConfiguration Configuration
+@{
+    ViewData["Title"] = Model.Campaign?.Title ?? "Chi tiết chiến dịch";
+    var apiUrl = Configuration["ApiSettings:BaseUrl"];
+}
+
+@if (Model.Campaign == null)
+{
+    <div class="container mt-5 text-center">
+        <div class="alert alert-danger">
+            <i class="fas fa-exclamation-circle fa-3x mb-3"></i>
+            <h4>Không tìm thấy chiến dịch</h4>
+            <a href="/Organization/Campaigns" class="btn btn-primary mt-3">Quay về danh sách chiến dịch</a>
+        </div>
+    </div>
+}
+else
+{
+    <div class="container mt-4">
+        <!-- Breadcrumb -->
+        <nav aria-label="breadcrumb" class="mb-3">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a href="/Organization/Dashboard" class="text-decoration-none">Dashboard</a></li>
+                <li class="breadcrumb-item"><a href="/Organization/Campaigns" class="text-decoration-none">Chiến dịch</a></li>
+                <li class="breadcrumb-item active">Chi tiết</li>
+            </ol>
+        </nav>
+
+        <!-- Campaign Header -->
+        <div class="card mb-4">
+            <img src="@Model.Campaign.ImageUrl" class="card-img-top"
+                 style="height: 300px; object-fit: cover;"
+                 onerror="this.src='https://via.placeholder.com/800x300?text=Campaign+Image'"
+                 alt="@Model.Campaign.Title">
+            <div class="card-body">
+                <div class="mb-3">
+                    <span class="badge bg-primary fs-6">@Model.Campaign.Category</span>
+                    @if (Model.Campaign.IsUrgent)
+                    {
+                        <span class="badge bg-danger fs-6 ms-2">
+                            <i class="fas fa-fire"></i> KHẨN CẤP
+                        </span>
+                    }
+                    <span class="badge bg-info fs-6 ms-2">@Model.Campaign.Status</span>
+                </div>
+
+                <h1 class="h2 fw-bold">@Model.Campaign.Title</h1>
+
+                <div class="mb-3">
+                    <span class="badge bg-warning text-dark fs-6">
+                        <i class="fas fa-coins"></i> +@Model.Campaign.PointsReward điểm
+                    </span>
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="mb-3">
+                    <div class="d-flex justify-content-between mb-2">
+                        <strong>Tiến độ tình nguyện viên</strong>
+                        <span>@Model.Campaign.CurrentVolunteers/@Model.Campaign.MaxVolunteers người</span>
+                    </div>
+                    <div class="progress" style="height: 20px;">
+                        <div class="progress-bar bg-success progress-bar-striped progress-bar-animated"
+                             style="width: @((Model.Campaign.CurrentVolunteers * 100.0 / Model.Campaign.MaxVolunteers))%">
+                            @String.Format("{0:0}%", (Model.Campaign.CurrentVolunteers * 100.0 / Model.Campaign.MaxVolunteers))
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab Navigation -->
+        <ul class="nav nav-tabs mb-4" id="campaignTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <a class="nav-link @(Model.ActiveTab == "overview" ? "active" : "")" 
+                   href="?id=@Model.Id&tab=overview" role="tab">
+                    <i class="fas fa-info-circle"></i> Tổng quan
+                </a>
+            </li>
+            <li class="nav-item" role="presentation">
+                <a class="nav-link @(Model.ActiveTab == "volunteers" ? "active" : "")" 
+                   href="?id=@Model.Id&tab=volunteers" role="tab">
+                    <i class="fas fa-users"></i> Tình nguyện viên
+                    @if (Model.PendingRegistrations.Count > 0)
+                    {
+                        <span class="badge bg-warning text-dark ms-1">@Model.PendingRegistrations.Count</span>
+                    }
+                </a>
+            </li>
+        </ul>
+
+        <!-- Tab Content -->
+        <div class="tab-content">
+            @if (Model.ActiveTab == "overview")
+            {
+                <!-- Overview Tab -->
+                <div class="row">
+                    <!-- Main Content -->
+                    <div class="col-lg-8">
+                        <!-- Campaign Details -->
+                        <div class="card mb-4">
+                            <div class="card-header bg-primary text-white">
+                                <h5 class="mb-0"><i class="fas fa-info-circle"></i> Thông tin chi tiết</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <h6><i class="fas fa-clock text-primary"></i> Thời gian</h6>
+                                        <p class="mb-1">
+                                            <strong>Bắt đầu:</strong> @Model.Campaign.StartDate.ToString("dd/MM/yyyy HH:mm")
+                                        </p>
+                                        <p class="mb-0">
+                                            <strong>Kết thúc:</strong> @Model.Campaign.EndDate.ToString("dd/MM/yyyy HH:mm")
+                                        </p>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <h6><i class="fas fa-map-marker-alt text-primary"></i> Địa điểm</h6>
+                                        <p class="mb-1"><strong>Khu vực:</strong> @Model.Campaign.Location</p>
+                                        <p class="mb-0 small text-muted">@Model.Campaign.DetailedLocation</p>
+                                    </div>
+                                </div>
+
+                                <hr>
+
+                                <div class="mb-3">
+                                    <h6><i class="fas fa-align-left text-primary"></i> Mô tả chiến dịch</h6>
+                                    <p class="text-muted">@Model.Campaign.Description</p>
+                                </div>
+
+                                <div class="mb-3">
+                                    <h6><i class="fas fa-clipboard-list text-primary"></i> Yêu cầu với tình nguyện viên</h6>
+                                    <p class="text-muted">@Model.Campaign.Requirements</p>
+                                </div>
+
+                                @if (!string.IsNullOrEmpty(Model.Campaign.NeededItems))
+                                {
+                                    <div class="mb-3">
+                                        <h6><i class="fas fa-box text-primary"></i> Đồ dùng cần chuẩn bị</h6>
+                                        <p class="text-muted">@Model.Campaign.NeededItems</p>
+                                    </div>
+                                }
+
+                                <div class="mb-3">
+                                    <h6><i class="fas fa-phone text-primary"></i> Thông tin liên hệ</h6>
+                                    <p class="text-muted mb-0">@Model.Campaign.ContactInfo</p>
+                                </div>
+
+                                @if (!string.IsNullOrEmpty(Model.Campaign.SponsorName))
+                                {
+                                    <hr>
+                                    <div class="mb-0">
+                                        <h6><i class="fas fa-handshake text-success"></i> Nhà tài trợ</h6>
+                                        <p class="text-muted mb-0">@Model.Campaign.SponsorName</p>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sidebar - Management -->
+                    <div class="col-lg-4">
+                        <div class="card sticky-top" style="top: 20px;">
+                            <div class="card-header bg-success text-white">
+                                <h5 class="mb-0">
+                                    <i class="fas fa-cogs"></i> Quản lý chiến dịch
+                                </h5>
+                            </div>
+                            <div class="card-body">
+                                <!-- Quick Stats -->
+                                <div class="row text-center mb-3">
+                                    <div class="col-6">
+                                        <div class="border rounded p-2">
+                                            <h4 class="text-primary mb-0">@Model.PendingRegistrations.Count</h4>
+                                            <small class="text-muted">Chờ duyệt</small>
+                                        </div>
+                                    </div>
+                                    <div class="col-6">
+                                        <div class="border rounded p-2">
+                                            <h4 class="text-success mb-0">@Model.ApprovedRegistrations.Count</h4>
+                                            <small class="text-muted">Đã duyệt</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Action Buttons -->
+                                <div class="d-grid gap-2">
+                                    <a href="/Organization/EditCampaign?id=@Model.Campaign.Id" class="btn btn-primary">
+                                        <i class="fas fa-edit"></i> Chỉnh sửa
+                                    </a>
+                                    <a href="/Organization/Attendance?CampaignId=@Model.Campaign.Id" class="btn btn-success">
+                                        <i class="fas fa-clipboard-check"></i> Điểm danh
+                                    </a>
+                                    <a href="/Organization/ReportPdf?id=@Model.Campaign.Id" class="btn btn-info" target="_blank">
+                                        <i class="fas fa-file-pdf"></i> Báo cáo PDF
+                                    </a>
+                                </div>
+
+                                <hr class="my-3">
+
+                                <div class="text-center">
+                                    <a href="/Organization/Campaigns" class="btn btn-outline-secondary">
+                                        <i class="fas fa-arrow-left"></i> Quay lại
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+            else if (Model.ActiveTab == "volunteers")
+            {
+                <!-- Volunteers Tab -->
+                <div class="row">
+                    <div class="col-12">
+                        @if (Model.PendingRegistrations.Any() || Model.ApprovedRegistrations.Any())
+                        {
+                            <!-- Pending Registrations -->
+                            @if (Model.PendingRegistrations.Any())
+                            {
+                                <div class="card mb-4">
+                                    <div class="card-header bg-warning text-dark">
+                                        <h5 class="mb-0">
+                                            <i class="fas fa-clock"></i> Chờ duyệt (@Model.PendingRegistrations.Count)
+                                        </h5>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="row">
+                                            @foreach (var reg in Model.PendingRegistrations)
+                                            {
+                                                <div class="col-md-6 col-lg-4 mb-3">
+                                                    <div class="card border-warning h-100">
+                                                        <div class="card-body text-center">
+                                                            @{
+                                                                var imageUrl = !string.IsNullOrEmpty(reg.VolunteerImage) ? reg.VolunteerImage : "";
+                                                                var hasImage = !string.IsNullOrEmpty(imageUrl);
+                                                            }
+                                                            @if (hasImage)
+                                                            {
+                                                                <img src="@imageUrl" class="rounded-circle mb-3 border border-2 border-warning" 
+                                                                     style="width: 80px; height: 80px; object-fit: cover;"
+                                                                     onerror="console.log('Image failed to load:', this.src); this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
+                                                                     alt="Ảnh của @reg.VolunteerName">
+                                                                <div class="rounded-circle bg-warning text-dark align-items-center justify-content-center mb-3 border border-2 border-warning"
+                                                                     style="width: 80px; height: 80px; font-size: 2rem; display: none;">
+                                                                    <i class="fas fa-user"></i>
+                                                                </div>
+                                                            }
+                                                            else
+                                                            {
+                                                                <div class="rounded-circle bg-warning text-dark d-inline-flex align-items-center justify-content-center mb-3 border border-2 border-warning"
+                                                                     style="width: 80px; height: 80px; font-size: 2rem;">
+                                                                    <i class="fas fa-user"></i>
+                                                                </div>
+                                                            }
+                                                            <h6 class="card-title fw-bold">@reg.VolunteerName</h6>
+                                                            <p class="card-text small text-muted mb-2">@reg.RoleName</p>
+                                                            <p class="card-text small mb-2">
+                                                                <i class="fas fa-calendar"></i> @reg.SelectedDate.ToString("dd/MM/yyyy")
+                                                            </p>
+                                                            <p class="card-text small mb-3">
+                                                                <i class="fas fa-clock"></i> @reg.Shift
+                                                            </p>
+                                                            @if (!string.IsNullOrEmpty(reg.Notes))
+                                                            {
+                                                                <p class="card-text small text-muted mb-3">
+                                                                    <i class="fas fa-comment"></i> @reg.Notes
+                                                                </p>
+                                                            }
+                                                            <div class="btn-group w-100">
+                                                                <form method="post" class="flex-fill">
+                                                                    <input type="hidden" name="registrationId" value="@reg.Id" />
+                                                                    <button type="submit" asp-page-handler="Approve" class="btn btn-success btn-sm w-100">
+                                                                        <i class="fas fa-check"></i> Duyệt
+                                                                    </button>
+                                                                </form>
+                                                                <form method="post" class="flex-fill ms-1">
+                                                                    <input type="hidden" name="registrationId" value="@reg.Id" />
+                                                                    <button type="submit" asp-page-handler="Reject" class="btn btn-danger btn-sm w-100">
+                                                                        <i class="fas fa-times"></i> Từ chối
+                                                                    </button>
+                                                                </form>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            }
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+
+                            <!-- Approved Registrations -->
+                            @if (Model.ApprovedRegistrations.Any())
+                            {
+                                <div class="card">
+                                    <div class="card-header bg-success text-white">
+                                        <h5 class="mb-0">
+                                            <i class="fas fa-check-circle"></i> Đã duyệt (@Model.ApprovedRegistrations.Count)
+                                        </h5>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="row">
+                                            @foreach (var reg in Model.ApprovedRegistrations)
+                                            {
+                                                <div class="col-md-6 col-lg-4 mb-3">
+                                                    <div class="card border-success h-100">
+                                                        <div class="card-body text-center">
+                                                            @{
+                                                                var approvedImageUrl = !string.IsNullOrEmpty(reg.VolunteerImage) ? reg.VolunteerImage : "";
+                                                                var hasApprovedImage = !string.IsNullOrEmpty(approvedImageUrl);
+                                                            }
+                                                            @if (hasApprovedImage)
+                                                            {
+                                                                <img src="@approvedImageUrl" class="rounded-circle mb-3 border border-2 border-success" 
+                                                                     style="width: 80px; height: 80px; object-fit: cover;"
+                                                                     onerror="console.log('Approved image failed to load:', this.src); this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
+                                                                     alt="Ảnh của @reg.VolunteerName">
+                                                                <div class="rounded-circle bg-success text-white align-items-center justify-content-center mb-3 border border-2 border-success"
+                                                                     style="width: 80px; height: 80px; font-size: 2rem; display: none;">
+                                                                    <i class="fas fa-user"></i>
+                                                                </div>
+                                                            }
+                                                            else
+                                                            {
+                                                                <div class="rounded-circle bg-success text-white d-inline-flex align-items-center justify-content-center mb-3 border border-2 border-success"
+                                                                     style="width: 80px; height: 80px; font-size: 2rem;">
+                                                                    <i class="fas fa-user"></i>
+                                                                </div>
+                                                            }
+                                                            <h6 class="card-title fw-bold">@reg.VolunteerName</h6>
+                                                            <p class="card-text small text-muted mb-2">@reg.RoleName</p>
+                                                            <p class="card-text small mb-2">
+                                                                <i class="fas fa-calendar"></i> @reg.SelectedDate.ToString("dd/MM/yyyy")
+                                                            </p>
+                                                            <p class="card-text small mb-2">
+                                                                <i class="fas fa-clock"></i> @reg.Shift
+                                                            </p>
+                                                            @if (!string.IsNullOrEmpty(reg.Email))
+                                                            {
+                                                                <p class="card-text small mb-2">
+                                                                    <i class="fas fa-envelope"></i> @reg.Email
+                                                                </p>
+                                                            }
+                                                            @if (!string.IsNullOrEmpty(reg.PhoneNumber))
+                                                            {
+                                                                <p class="card-text small mb-2">
+                                                                    <i class="fas fa-phone"></i> @reg.PhoneNumber
+                                                                </p>
+                                                            }
+                                                            <div class="mt-2">
+                                                                @if (reg.IsAttended)
+                                                                {
+                                                                    <span class="badge bg-success">
+                                                                        <i class="fas fa-check"></i> Đã điểm danh
+                                                                    </span>
+                                                                    @if (reg.AttendanceTime.HasValue)
+                                                                    {
+                                                                        <small class="d-block text-muted mt-1">
+                                                                            @reg.AttendanceTime.Value.ToString("dd/MM/yyyy HH:mm")
+                                                                        </small>
+                                                                    }
+                                                                }
+                                                                else
+                                                                {
+                                                                    <span class="badge bg-secondary">
+                                                                        <i class="fas fa-clock"></i> Chưa điểm danh
+                                                                    </span>
+                                                                }
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            }
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        }
+                        else
+                        {
+                            <div class="card">
+                                <div class="card-body text-center py-5">
+                                    <i class="fas fa-users fa-3x text-muted mb-3"></i>
+                                    <h5>Chưa có tình nguyện viên</h5>
+                                    <p class="text-muted">Chưa có đăng ký nào cho chiến dịch này</p>
+                                    <a href="/Organization/Campaigns" class="btn btn-primary mt-3">
+                                        <i class="fas fa-arrow-left"></i> Quay về danh sách chiến dịch
+                                    </a>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+}
+
+@section Styles {
+    <style>
+        .sticky-top {
+            top: 80px !important;
+        }
+
+        .card {
+            transition: transform 0.2s;
+        }
+
+            .card:hover {
+                transform: translateY(-2px);
+            }
+    </style>
+}

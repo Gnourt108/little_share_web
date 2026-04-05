@@ -1,0 +1,305 @@
+﻿@page
+@model little_share_fe.Pages.HomeModel
+@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<link rel="stylesheet" href="~/css/chatbot.css">
+
+<div class="container mt-4">
+    <!-- User Stats -->
+    <div class="row mb-4">
+        <div class="col-md-4">
+            <div class="card" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <div class="card-body text-white text-center">
+                    <i class="fas fa-coins fa-3x mb-2 opacity-75"></i>
+                    <h2 class="display-4 fw-bold mb-0">@Model.UserProfile.Points</h2>
+                    <p class="mb-0">Điểm tích lũy</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <div class="card-body text-white text-center">
+                    <i class="fas fa-donate fa-3x mb-2 opacity-75"></i>
+                    <h2 class="display-4 fw-bold mb-0">@Model.UserProfile.DonationsCount</h2>
+                    <p class="mb-0">Lần quyên góp</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                <div class="card-body text-white text-center">
+                    <i class="fas fa-hands-helping fa-3x mb-2 opacity-75"></i>
+                    <h2 class="display-4 fw-bold mb-0">@Model.UserProfile.CampaignsJoined</h2>
+                    <p class="mb-0">Chiến dịch tham gia</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="row mb-4">
+        <div class="col-md-6 mb-3">
+            <a href="/User/Donate" class="text-decoration-none">
+                <div class="card border-0" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                    <div class="card-body text-white">
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div>
+                                <h4 class="mb-1"><i class="fas fa-hand-holding-heart"></i> Quyên góp</h4>
+                                <p class="mb-0">Chia sẻ yêu thương, nhận điểm thưởng</p>
+                            </div>
+                            <i class="fas fa-arrow-right fa-2x opacity-75"></i>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+        <div class="col-md-6 mb-3">
+            <a href="/User/Rewards" class="text-decoration-none">
+                <div class="card border-0" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                    <div class="card-body text-white">
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div>
+                                <h4 class="mb-1"><i class="fas fa-gift"></i> Đổi quà</h4>
+                                <p class="mb-0">Sử dụng điểm để nhận quà tặng</p>
+                            </div>
+                            <i class="fas fa-arrow-right fa-2x opacity-75"></i>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <!-- Search and Filter -->
+    <div class="card mb-4">
+        <div class="card-body">
+            <form method="get" class="row g-3">
+                <div class="col-md-6">
+                    <div class="input-group">
+                        <span class="input-group-text bg-white">
+                            <i class="fas fa-search"></i>
+                        </span>
+                        <input type="text" name="search" class="form-control"
+                               placeholder="Tìm kiếm chiến dịch..." value="@Model.Search">
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <select name="category" class="form-select">
+                        <option value="Tất cả" selected="@(Model.Category == "Tất cả")">Tất cả</option>
+                        <option value="Giáo dục" selected="@(Model.Category == "Giáo dục")">Giáo dục</option>
+                        <option value="Nấu ăn" selected="@(Model.Category == "Nấu ăn")">Nấu ăn</option>
+                        <option value="Môi trường" selected="@(Model.Category == "Môi trường")">Môi trường</option>
+                        <option value="Y tế" selected="@(Model.Category == "Y tế")">Y tế</option>
+                        <option value="Khẩn cấp" selected="@(Model.Category == "Khẩn cấp")">Khẩn cấp</option>
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <button type="submit" class="btn btn-primary w-100">
+                        <i class="fas fa-filter"></i> Lọc
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Urgent Campaigns -->
+    @if (Model.UrgentCampaigns.Any())
+    {
+        <div class="mb-4">
+            <h4 class="text-danger mb-3">
+                <i class="fas fa-exclamation-triangle"></i> Chiến dịch khẩn cấp
+            </h4>
+            <div class="row">
+                @foreach (var campaign in Model.UrgentCampaigns)
+                {
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100 border-danger border-2">
+                            <div class="position-relative">
+                                <img src="@campaign.ImageUrl" class="card-img-top"
+                                     style="height: 200px; object-fit: cover;" alt="@campaign.Title">
+                                <span class="position-absolute top-0 end-0 m-2 badge bg-danger fs-6">
+                                    <i class="fas fa-fire"></i> KHẨN CẤP
+                                </span>
+                            </div>
+                            <div class="card-body">
+                                <span class="badge bg-primary mb-2">@campaign.Category</span>
+                                <h5 class="card-title">@campaign.Title</h5>
+                                <p class="card-text text-muted small text-truncate">@campaign.Description</p>
+
+                                <div class="mb-2">
+                                    <small class="text-muted">
+                                        <i class="fas fa-building"></i> @campaign.OrganizationName
+                                    </small>
+                                </div>
+
+                                <div class="mb-2">
+                                    <small class="text-muted">
+                                        <i class="fas fa-map-marker-alt"></i> @campaign.Location
+                                    </small>
+                                </div>
+
+                                <div class="progress mb-2" style="height: 8px;">
+                                    <div class="progress-bar bg-danger"
+                                         style="width: @((campaign.CurrentVolunteers * 100.0 / campaign.MaxVolunteers))%"></div>
+                                </div>
+                                <small class="text-muted">
+                                    @campaign.CurrentVolunteers/@campaign.MaxVolunteers tình nguyện viên
+                                </small>
+
+                                <div class="mt-3">
+                                    <span class="badge bg-warning text-dark">
+                                        <i class="fas fa-coins"></i> +@campaign.PointsReward điểm
+                                    </span>
+                                </div>
+
+                                <a href="/User/CampaignDetails?id=@campaign.Id" class="btn btn-danger w-100 mt-3">
+                                    <i class="fas fa-info-circle"></i> Chi tiết
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    }
+
+    <!-- All Campaigns -->
+    <div class="mb-4">
+        <h4 class="mb-3">
+            <i class="fas fa-list"></i>
+            @(Model.Category != "Tất cả" ? "Chiến dịch " + Model.Category : "Tất cả chiến dịch")
+            <span class="badge bg-secondary">@Model.Campaigns.Count</span>
+        </h4>
+
+        @if (Model.Campaigns.Any())
+        {
+            <div class="row">
+                @foreach (var campaign in Model.Campaigns)
+                {
+                    <div class="col-md-4 mb-4">
+                        <div class="card h-100">
+                            <div class="position-relative">
+                                <img src="@campaign.ImageUrl" class="card-img-top"
+                                     style="height: 200px; object-fit: cover;" alt="@campaign.Title">
+                                @if (campaign.IsUrgent)
+                                {
+                                    <span class="position-absolute top-0 end-0 m-2 badge bg-danger">
+                                        <i class="fas fa-fire"></i> KHẨN CẤP
+                                    </span>
+                                }
+                            </div>
+                            <div class="card-body">
+                                <span class="badge bg-primary mb-2">@campaign.Category</span>
+                                <h5 class="card-title">@campaign.Title</h5>
+                                <p class="card-text text-muted small" style="height: 40px; overflow: hidden;">
+                                    @campaign.Description
+                                </p>
+
+                                <div class="mb-2">
+                                    <small class="text-muted">
+                                        <i class="fas fa-building"></i> @campaign.OrganizationName
+                                    </small>
+                                </div>
+
+                                <div class="mb-2">
+                                    <small class="text-muted">
+                                        <i class="fas fa-map-marker-alt"></i> @campaign.Location
+                                    </small>
+                                </div>
+
+                                <div class="mb-2">
+                                    <small class="text-muted">
+                                        <i class="fas fa-calendar"></i>
+                                        @campaign.StartDate.ToString("dd/MM/yyyy")
+                                    </small>
+                                </div>
+
+                                <div class="progress mb-2" style="height: 8px;">
+                                    <div class="progress-bar bg-success"
+                                         style="width: @((campaign.CurrentVolunteers * 100.0 / campaign.MaxVolunteers))%"></div>
+                                </div>
+                                <small class="text-muted">
+                                    @campaign.CurrentVolunteers/@campaign.MaxVolunteers TNV
+                                </small>
+
+                                <div class="mt-3">
+                                    <span class="badge bg-warning text-dark">
+                                        <i class="fas fa-coins"></i> +@campaign.PointsReward điểm
+                                    </span>
+                                </div>
+
+                                <a href="/User/CampaignDetails?id=@campaign.Id" class="btn btn-primary w-100 mt-3">
+                                    <i class="fas fa-info-circle"></i> Chi tiết
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <div class="text-center py-5">
+                <i class="fas fa-inbox fa-4x text-muted mb-3"></i>
+                <h5 class="text-muted">Không tìm thấy chiến dịch nào</h5>
+                <p class="text-muted">Hãy thử tìm kiếm với từ khóa khác hoặc thay đổi bộ lọc</p>
+            </div>
+        }
+    </div>
+</div>
+
+<!--Icon message thả nổi-->
+<button class="chat-button" id="chatButton">
+    <i class="fas fa-comments"></i>
+    <span class="notification-badge">1</span>
+</button>
+
+<!-- Cửa sổ Chat -->
+<div class="chat-window" id="chatWindow">
+    <div class="chat-header">
+        <div class="chat-header-info">
+            <div class="bot-avatar"><i class="fas fa-heart"></i></div>
+            <div class="bot-status">
+                <h3>Trợ Lý Thiện Nguyện</h3>
+                <div class="status-indicator">
+                    <span class="status-dot"></span>
+                    <span>Đang hoạt động</span>
+                </div>
+            </div>
+        </div>
+        <button class="close-btn" id="closeBtn"><i class="fas fa-times"></i></button>
+    </div>
+
+    <div class="quick-actions">
+        <div class="quick-actions-title">CÂU HỎI NHANH</div>
+        <div class="quick-buttons">
+            <button class="quick-btn" data-question="Làm sao để tham gia chiến dịch?">🚀 Cách tham gia</button>
+            <button class="quick-btn" data-question="Tôi có thể quyên góp những gì?">💝 Quyên góp gì?</button>
+            <button class="quick-btn" data-question="Điểm thưởng hoạt động thế nào?">⭐ Điểm thưởng</button>
+            <button class="quick-btn" data-question="Có chiến dịch khẩn cấp không?">🔥 Khẩn cấp</button>
+        </div>
+    </div>
+
+    <div class="chat-body" id="chatBody">
+        <div class="welcome-message">
+            <div class="welcome-icon"><i class="fas fa-hands-helping"></i></div>
+            <h4>Xin chào! 👋</h4>
+            <p>Tôi là trợ lý AI về thiện nguyện</p>
+        </div>
+    </div>
+
+    <div class="chat-footer">
+        <div class="input-container">
+            <input type="text" class="chat-input" id="chatInput" placeholder="Nhập câu hỏi...">
+            <button class="send-btn" id="sendBtn"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+</div>
+
+
+
+@@section Scripts {
+    <script src="~/js/chatbot.js"></script>
+}

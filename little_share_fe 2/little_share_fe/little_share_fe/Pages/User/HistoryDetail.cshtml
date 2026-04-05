@@ -1,0 +1,170 @@
+@page
+@model little_share_fe.Pages.User.HistoryDetailModel
+@{
+    ViewData["Title"] = "Chi tiết lịch sử tham gia";
+}
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-8 mx-auto">
+            <div class="card">
+                <div class="card-header bg-primary text-white">
+                    <h4><i class="fas fa-info-circle"></i> Chi tiết lịch sử tham gia</h4>
+                </div>
+                <div class="card-body">
+                    @if (Model.Detail != null)
+                    {
+                        <!-- Thông tin chiến dịch -->
+                        <h5 class="text-primary">@Model.Detail.CampaignTitle</h5>
+                        <p class="text-muted">@Model.Detail.CampaignDescription</p>
+                        
+                        @if (!string.IsNullOrEmpty(Model.Detail.ImageUrl))
+                        {
+                            <img src="@Model.Detail.ImageUrl" class="img-fluid mb-3" alt="Campaign Image" />
+                        }
+
+                        <hr />
+
+                        <!-- Thông tin đăng ký -->
+                        <h6><i class="fas fa-user"></i> Thông tin đăng ký</h6>
+                        <table class="table table-borderless">
+                            <tr>
+                                <td><strong>Vai trò:</strong></td>
+                                <td>@Model.Detail.RoleName</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ngày tham gia:</strong></td>
+                                <td>@Model.Detail.SelectedDate.ToString("dd/MM/yyyy")</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ca làm việc:</strong></td>
+                                <td>@Model.Detail.Shift</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Trạng thái:</strong></td>
+                                <td>
+                                    @if (Model.Detail.Status == "Approved")
+                                    {
+                                        <span class="badge bg-success">Đã duyệt</span>
+                                    }
+                                    else if (Model.Detail.Status == "Pending")
+                                    {
+                                        <span class="badge bg-warning">Chờ duyệt</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-danger">Từ chối</span>
+                                    }
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Điểm danh:</strong></td>
+                                <td>
+                                    @if (Model.Detail.IsAttended)
+                                    {
+                                        <span class="badge bg-success">
+                                            <i class="fas fa-check"></i> Đã tham gia
+                                        </span>
+                                        @if (Model.Detail.AttendanceTime.HasValue)
+                                        {
+                                            <small class="text-muted">
+                                                (@Model.Detail.AttendanceTime.Value.ToString("dd/MM/yyyy HH:mm"))
+                                            </small>
+                                        }
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-secondary">Chưa tham gia</span>
+                                    }
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Điểm thưởng:</strong></td>
+                                <td>
+                                    @if (Model.Detail.IsAttended)
+                                    {
+                                        <span class="text-success">+@Model.Detail.PointsReward điểm</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-muted">0 điểm</span>
+                                    }
+                                </td>
+                            </tr>
+                            @if (!string.IsNullOrEmpty(Model.Detail.Notes))
+                            {
+                                <tr>
+                                    <td><strong>Ghi chú:</strong></td>
+                                    <td>@Model.Detail.Notes</td>
+                                </tr>
+                            }
+                        </table>
+
+                        <hr />
+
+                        <!-- Thông tin chiến dịch chi tiết -->
+                        <h6><i class="fas fa-map-marker-alt"></i> Thông tin chiến dịch</h6>
+                        <table class="table table-borderless">
+                            <tr>
+                                <td><strong>Địa điểm:</strong></td>
+                                <td>@Model.Detail.Location</td>
+                            </tr>
+                            @if (!string.IsNullOrEmpty(Model.Detail.DetailedLocation))
+                            {
+                                <tr>
+                                    <td><strong>Địa chỉ chi tiết:</strong></td>
+                                    <td>@Model.Detail.DetailedLocation</td>
+                                </tr>
+                            }
+                            <tr>
+                                <td><strong>Thời gian:</strong></td>
+                                <td>
+                                    @Model.Detail.StartDate.ToString("dd/MM/yyyy") - 
+                                    @Model.Detail.EndDate.ToString("dd/MM/yyyy")
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Danh mục:</strong></td>
+                                <td>@Model.Detail.Category</td>
+                            </tr>
+                        </table>
+
+                        <hr />
+
+                        <!-- Thông tin tổ chức -->
+                        <h6><i class="fas fa-building"></i> Thông tin tổ chức</h6>
+                        <table class="table table-borderless">
+                            <tr>
+                                <td><strong>Tên tổ chức:</strong></td>
+                                <td>@Model.Detail.OrganizationName</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Email:</strong></td>
+                                <td>@Model.Detail.OrganizationEmail</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Số điện thoại:</strong></td>
+                                <td>@Model.Detail.OrganizationPhone</td>
+                            </tr>
+                        </table>
+
+                        <!-- QR Code -->
+                        @if (!string.IsNullOrEmpty(Model.Detail.QRCode))
+                        {
+                            <hr />
+                            <h6><i class="fas fa-qrcode"></i> Mã QR</h6>
+                            <div class="text-center">
+                                <img src="@Model.Detail.QRCode" alt="QR Code" style="max-width: 200px;" />
+                            </div>
+                        }
+                    }
+                </div>
+                <div class="card-footer">
+                    <a href="/User/History" class="btn btn-secondary">
+                        <i class="fas fa-arrow-left"></i> Quay lại
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

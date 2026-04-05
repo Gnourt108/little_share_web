@@ -1,0 +1,160 @@
+﻿@page
+@model little_share_fe.Pages.Organization.CampaignsModel
+@{
+    ViewData["Title"] = "Quản lý chiến dịch";
+}
+@if (!string.IsNullOrEmpty(Model.SuccessMessage))
+{
+    <div class="alert alert-success alert-dismissible fade show">
+        <i class="fas fa-check-circle"></i> @Model.SuccessMessage
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+@if (!string.IsNullOrEmpty(Model.ErrorMessage))
+{
+    <div class="alert alert-danger alert-dismissible fade show">
+        <i class="fas fa-exclamation-circle"></i> @Model.ErrorMessage
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+
+<div class="container-fluid mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2><i class="fas fa-tasks text-primary"></i> Quản lý chiến dịch</h2>
+            <p class="text-muted">Danh sách toàn bộ chiến dịch của tổ chức</p>
+        </div>
+        <a href="/Organization/CreateCampaign" class="btn btn-primary btn-lg">
+            <i class="fas fa-plus-circle"></i> Tạo chiến dịch mới
+        </a>
+    </div>
+
+    <!-- Filters -->
+    <div class="card mb-4">
+        <div class="card-body">
+            <form method="get" class="row g-3">
+                <div class="col-md-6">
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="fas fa-search"></i></span>
+                        <input type="text" name="SearchQuery" class="form-control"
+                               placeholder="Tìm kiếm chiến dịch..." value="@Model.SearchQuery">
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <select name="StatusFilter" class="form-select">
+                        <option value="All" selected="@(Model.StatusFilter == "All")">Tất cả trạng thái</option>
+                        <option value="Upcoming" selected="@(Model.StatusFilter == "Upcoming")">Sắp diễn ra</option>
+                        <option value="Ongoing" selected="@(Model.StatusFilter == "Ongoing")">Đang diễn ra</option>
+                        <option value="Completed" selected="@(Model.StatusFilter == "Completed")">Đã kết thúc</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <button type="submit" class="btn btn-primary w-100">
+                        <i class="fas fa-filter"></i> Lọc
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Campaigns List -->
+    @if (!Model.Campaigns.Any())
+    {
+        <div class="text-center py-5">
+            <i class="fas fa-inbox fa-4x text-muted mb-3"></i>
+            <h4 class="text-muted">Không tìm thấy chiến dịch nào</h4>
+            <a href="/Organization/CreateCampaign" class="btn btn-primary mt-3">
+                <i class="fas fa-plus"></i> Tạo chiến dịch đầu tiên
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="row">
+            @foreach (var campaign in Model.Campaigns)
+            {
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="position-relative">
+                            <img src="@campaign.ImageUrl" class="card-img-top"
+                                 style="height: 200px; object-fit: cover;" alt="@campaign.Title">
+                            @if (campaign.Status == "Ongoing")
+                            {
+                                <span class="position-absolute top-0 end-0 m-2 badge bg-success">
+                                    <i class="fas fa-play-circle"></i> Đang diễn ra
+                                </span>
+                            }
+                            else if (campaign.Status == "Upcoming")
+                            {
+                                <span class="position-absolute top-0 end-0 m-2 badge bg-warning">
+                                    <i class="fas fa-clock"></i> Sắp diễn ra
+                                </span>
+                            }
+                            else
+                            {
+                                <span class="position-absolute top-0 end-0 m-2 badge bg-secondary">
+                                    <i class="fas fa-check"></i> Đã kết thúc
+                                </span>
+                            }
+                        </div>
+                        <div class="card-body">
+                            <div class="mb-2">
+                                <span class="badge bg-primary">@campaign.Category</span>
+                                @if (campaign.HasSponsor)
+                                {
+                                    <span class="badge bg-success ms-1">
+                                        <i class="fas fa-handshake"></i> Có tài trợ
+                                    </span>
+                                }
+                            </div>
+                            <h5 class="card-title">@campaign.Title</h5>
+
+                            <div class="mb-2">
+                                <small class="text-muted">
+                                    <i class="fas fa-map-marker-alt"></i> @campaign.Location
+                                </small>
+                            </div>
+
+                            <div class="mb-2">
+                                <small class="text-muted">
+                                    <i class="fas fa-calendar"></i>
+                                    @campaign.StartDate.ToString("dd/MM/yyyy") - @campaign.EndDate.ToString("dd/MM/yyyy")
+                                </small>
+                            </div>
+
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <small><strong>Tình nguyện viên:</strong></small>
+                                    <small>@campaign.CurrentVolunteers/@campaign.MaxVolunteers</small>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar @(campaign.CurrentVolunteers >= campaign.MaxVolunteers ? "bg-success" : "bg-primary")"
+                                         style="width: @((campaign.CurrentVolunteers * 100.0 / campaign.MaxVolunteers))%"></div>
+                                </div>
+                            </div>
+
+                            <div class="d-grid gap-2">
+                                <a href="/Organization/CampaignDetail?id=@campaign.Id" class="btn btn-primary">
+                                    <i class="fas fa-eye"></i> Chi tiết
+                                </a>
+                                <div class="btn-group">
+                                    <a href="/Organization/EditCampaign?id=@campaign.Id" class="btn btn-outline-secondary">
+                                        <i class="fas fa-edit"></i> Chỉnh sửa
+                                    </a>
+                                    <form method="post" asp-page-handler="Delete" asp-route-id="@campaign.Id" 
+                                    onsubmit="return confirm('⚠️ Bạn có chắc chắn muốn xóa chiến dịch này?\n\nLưu ý: Tất cả đăng ký tham gia sẽ bị xóa!');" 
+                                    style="display: inline;">
+                                    <button type="submit" class="btn btn-outline-danger">
+                                        <i class="fas fa-trash"></i> Xóa
+                                    </button>
+                                </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

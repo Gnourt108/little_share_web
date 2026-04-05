@@ -1,0 +1,514 @@
+﻿@page
+@model little_share_fe.Pages.Organization.EditCampaignModel
+@{
+    ViewData["Title"] = "Chỉnh sửa chiến dịch";
+}
+
+<style>
+    .edit-container {
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        min-height: 100vh;
+        padding: 2rem 0;
+    }
+
+    .edit-card {
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        border: none;
+        overflow: hidden;
+    }
+
+    .edit-header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 2rem;
+        position: relative;
+        overflow: hidden;
+    }
+
+        .edit-header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: pulse 8s ease-in-out infinite;
+        }
+
+    @@keyframes pulse {
+        0%, 100% {
+            transform: scale(1);
+        }
+
+        50% {
+            transform: scale(1.1);
+        }
+    }
+
+    .section-header {
+        background: linear-gradient(90deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+        padding: 1rem 1.5rem;
+        border-radius: 15px;
+        margin-bottom: 1.5rem;
+        border-left: 5px solid #667eea;
+    }
+
+    .form-label {
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 0.5rem;
+    }
+
+    .form-control, .form-select {
+        border-radius: 10px;
+        border: 2px solid #e0e0e0;
+        padding: 0.75rem 1rem;
+        transition: all 0.3s ease;
+    }
+
+        .form-control:focus, .form-select:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+        }
+
+    .btn-save {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        border: none;
+        padding: 1rem 3rem;
+        font-weight: 600;
+        border-radius: 15px;
+        transition: all 0.3s ease;
+    }
+
+        .btn-save:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+    .btn-cancel {
+        background: #6c757d;
+        border: none;
+        padding: 1rem 3rem;
+        font-weight: 600;
+        border-radius: 15px;
+        transition: all 0.3s ease;
+    }
+
+        .btn-cancel:hover {
+            background: #5a6268;
+            transform: translateY(-3px);
+        }
+
+    .btn-delete {
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        border: none;
+        padding: 1rem 2rem;
+        font-weight: 600;
+        border-radius: 15px;
+        transition: all 0.3s ease;
+    }
+
+        .btn-delete:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(245, 87, 108, 0.4);
+        }
+
+    .form-check-input:checked {
+        background-color: #667eea;
+        border-color: #667eea;
+    }
+
+    .alert {
+        border-radius: 15px;
+        border: none;
+    }
+
+    .image-preview-container {
+        position: relative;
+        display: inline-block;
+    }
+
+    .current-image {
+        max-width: 100%;
+        max-height: 250px;
+        border-radius: 15px;
+        border: 3px solid #e0e0e0;
+        object-fit: cover;
+    }
+
+    .image-overlay {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        background: rgba(0,0,0,0.7);
+        color: white;
+        padding: 0.5rem 1rem;
+        border-radius: 10px;
+        font-size: 0.85rem;
+    }
+
+    .new-image-preview {
+        max-width: 100%;
+        max-height: 250px;
+        border-radius: 15px;
+        border: 3px dashed #667eea;
+        object-fit: cover;
+        margin-top: 1rem;
+    }
+</style>
+
+<div class="edit-container">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-10 offset-lg-1">
+                <!-- Breadcrumb -->
+                <nav aria-label="breadcrumb" class="mb-3">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="/Organization/Dashboard">Dashboard</a></li>
+                        <li class="breadcrumb-item"><a href="/Organization/Campaigns">Chiến dịch</a></li>
+                        <li class="breadcrumb-item"><a href="/Organization/CampaignDetail?id=@Model.Id">Chi tiết</a></li>
+                        <li class="breadcrumb-item active">Chỉnh sửa</li>
+                    </ol>
+                </nav>
+
+                <div class="edit-card">
+                    <div class="edit-header position-relative">
+                        <h2 class="mb-0 position-relative">
+                            <i class="fas fa-edit me-2"></i>
+                            Chỉnh sửa chiến dịch
+                        </h2>
+                        <p class="mb-0 opacity-75 mt-2 position-relative">
+                            Cập nhật thông tin chiến dịch thiện nguyện của bạn
+                        </p>
+                    </div>
+
+                    <div class="card-body p-4">
+                        @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+                        {
+                            <div class="alert alert-danger alert-dismissible fade show">
+                                <i class="fas fa-exclamation-circle me-2"></i>
+                                @Model.ErrorMessage
+                                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                            </div>
+                        }
+
+                        @if (!string.IsNullOrEmpty(Model.SuccessMessage))
+                        {
+                            <div class="alert alert-success alert-dismissible fade show">
+                                <i class="fas fa-check-circle me-2"></i>
+                                @Model.SuccessMessage
+                                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                            </div>
+                        }
+
+                        <!-- ✅ FORM UPDATE với enctype cho upload -->
+                        <form method="post" asp-page-handler="Update" enctype="multipart/form-data" id="updateForm">
+                            <!-- ✅ Hidden field để giữ Campaign ID -->
+                            <input type="hidden" asp-for="Id" />
+
+                            <!-- Thông tin cơ bản -->
+                            <div class="section-header">
+                                <h5 class="mb-0 text-primary">
+                                    <i class="fas fa-info-circle me-2"></i>
+                                    Thông tin cơ bản
+                                </h5>
+                            </div>
+
+                            <div class="row mb-3">
+                                <div class="col-md-8">
+                                    <label asp-for="Input.Title" class="form-label">
+                                        <i class="fas fa-heading text-primary me-1"></i> Tên chiến dịch *
+                                    </label>
+                                    <input asp-for="Input.Title" class="form-control" required>
+                                    <span asp-validation-for="Input.Title" class="text-danger"></span>
+                                </div>
+                                <div class="col-md-4">
+                                    <label asp-for="Input.Category" class="form-label">
+                                        <i class="fas fa-tags text-primary me-1"></i> Lĩnh vực *
+                                    </label>
+                                    <select asp-for="Input.Category" class="form-select" required>
+                                        <option value="">-- Chọn lĩnh vực --</option>
+                                        <option value="Giáo dục">Giáo dục</option>
+                                        <option value="Nấu ăn">Nấu ăn</option>
+                                        <option value="Môi trường">Môi trường</option>
+                                        <option value="Y tế">Y tế</option>
+                                        <option value="Khẩn cấp">Khẩn cấp</option>
+                                    </select>
+                                    <span asp-validation-for="Input.Category" class="text-danger"></span>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label asp-for="Input.Description" class="form-label">
+                                    <i class="fas fa-align-left text-primary me-1"></i> Mô tả chiến dịch *
+                                </label>
+                                <textarea asp-for="Input.Description" class="form-control" rows="4" required></textarea>
+                                <span asp-validation-for="Input.Description" class="text-danger"></span>
+                            </div>
+
+                            <!-- ✅ PHẦN UPLOAD ẢNH MỚI -->
+                            <div class="mb-4">
+                                <label class="form-label">
+                                    <i class="fas fa-image text-primary me-1"></i> Ảnh đại diện
+                                </label>
+
+                                <!-- Hiển thị ảnh hiện tại -->
+                                @if (!string.IsNullOrEmpty(Model.Input.ImageUrl))
+                                {
+                                    <div class="image-preview-container mb-3">
+                                        <img src="@Model.Input.ImageUrl" alt="Current Image" class="current-image" id="currentImage">
+                                        <div class="image-overlay">
+                                            <i class="fas fa-check-circle"></i> Ảnh hiện tại
+                                        </div>
+                                    </div>
+                                }
+
+                                <!-- Input upload ảnh mới -->
+                                <input asp-for="ImageFile" type="file" class="form-control" accept="image/*" id="imageInput">
+                                <small class="text-muted">
+                                    <i class="fas fa-info-circle"></i>
+                                    Chọn ảnh mới để thay đổi (JPG, PNG, tối đa 5MB). Để trống nếu giữ nguyên ảnh cũ.
+                                </small>
+
+                                <!-- Preview ảnh mới -->
+                                <div id="newImagePreview" style="display: none;" class="mt-3">
+                                    <div class="alert alert-info">
+                                        <i class="fas fa-upload me-2"></i> Ảnh mới sẽ được cập nhật:
+                                    </div>
+                                    <img id="previewImg" src="" alt="New Image Preview" class="new-image-preview">
+                                </div>
+
+                                <!-- Hidden field để giữ ImageUrl cũ -->
+                                <input type="hidden" asp-for="Input.ImageUrl" />
+                            </div>
+
+                            <!-- Thời gian và địa điểm -->
+                            <div class="section-header">
+                                <h5 class="mb-0 text-primary">
+                                    <i class="fas fa-map-marker-alt me-2"></i>
+                                    Thời gian và địa điểm
+                                </h5>
+                            </div>
+
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <label asp-for="Input.StartDate" class="form-label">
+                                        <i class="fas fa-calendar-plus text-success me-1"></i> Ngày bắt đầu *
+                                    </label>
+                                    <input asp-for="Input.StartDate" type="datetime-local" class="form-control" required>
+                                    <span asp-validation-for="Input.StartDate" class="text-danger"></span>
+                                </div>
+                                <div class="col-md-6">
+                                    <label asp-for="Input.EndDate" class="form-label">
+                                        <i class="fas fa-calendar-check text-danger me-1"></i> Ngày kết thúc *
+                                    </label>
+                                    <input asp-for="Input.EndDate" type="datetime-local" class="form-control" required>
+                                    <span asp-validation-for="Input.EndDate" class="text-danger"></span>
+                                </div>
+                            </div>
+
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <label asp-for="Input.Location" class="form-label">
+                                        <i class="fas fa-map text-info me-1"></i> Địa điểm *
+                                    </label>
+                                    <input asp-for="Input.Location" class="form-control" required>
+                                    <span asp-validation-for="Input.Location" class="text-danger"></span>
+                                </div>
+                                <div class="col-md-6">
+                                    <label asp-for="Input.DetailedLocation" class="form-label">
+                                        <i class="fas fa-location-arrow text-warning me-1"></i> Địa điểm cụ thể *
+                                    </label>
+                                    <input asp-for="Input.DetailedLocation" class="form-control" required>
+                                    <span asp-validation-for="Input.DetailedLocation" class="text-danger"></span>
+                                </div>
+                            </div>
+
+                            <!-- Tình nguyện viên -->
+                            <div class="section-header">
+                                <h5 class="mb-0 text-primary">
+                                    <i class="fas fa-users me-2"></i>
+                                    Tình nguyện viên
+                                </h5>
+                            </div>
+
+                            <div class="row mb-3">
+                                <div class="col-md-4">
+                                    <label asp-for="Input.MaxVolunteers" class="form-label">
+                                        <i class="fas fa-user-friends text-primary me-1"></i> Số lượng TNV *
+                                    </label>
+                                    <input asp-for="Input.MaxVolunteers" type="number" class="form-control" min="1" required>
+                                    <span asp-validation-for="Input.MaxVolunteers" class="text-danger"></span>
+                                </div>
+                                <div class="col-md-4">
+                                    <label asp-for="Input.PointsReward" class="form-label">
+                                        <i class="fas fa-coins text-warning me-1"></i> Điểm thưởng *
+                                    </label>
+                                    <input asp-for="Input.PointsReward" type="number" class="form-control" min="0" required>
+                                    <span asp-validation-for="Input.PointsReward" class="text-danger"></span>
+                                </div>
+                                <div class="col-md-4">
+                                    <label class="form-label d-block">
+                                        <i class="fas fa-exclamation-triangle text-danger me-1"></i> Tình trạng
+                                    </label>
+                                    <div class="form-check form-switch mt-2">
+                                        <input asp-for="Input.IsUrgent" class="form-check-input" type="checkbox" style="width: 3rem; height: 1.5rem;">
+                                        <label asp-for="Input.IsUrgent" class="form-check-label ms-2">
+                                            Đánh dấu là KHẨN CẤP
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label asp-for="Input.Requirements" class="form-label">
+                                    <i class="fas fa-clipboard-list text-primary me-1"></i> Yêu cầu với TNV *
+                                </label>
+                                <textarea asp-for="Input.Requirements" class="form-control" rows="3" required></textarea>
+                                <span asp-validation-for="Input.Requirements" class="text-danger"></span>
+                            </div>
+
+                            <div class="mb-4">
+                                <label asp-for="Input.NeededItems" class="form-label">
+                                    <i class="fas fa-box text-info me-1"></i> Đồ dùng cần chuẩn bị
+                                </label>
+                                <textarea asp-for="Input.NeededItems" class="form-control" rows="2"></textarea>
+                            </div>
+
+                            <!-- Liên hệ và tài trợ -->
+                            <div class="section-header">
+                                <h5 class="mb-0 text-primary">
+                                    <i class="fas fa-phone me-2"></i>
+                                    Liên hệ và tài trợ
+                                </h5>
+                            </div>
+
+                            <div class="row mb-4">
+                                <div class="col-md-6">
+                                    <label asp-for="Input.ContactInfo" class="form-label">
+                                        <i class="fas fa-address-card text-success me-1"></i> Thông tin liên hệ *
+                                    </label>
+                                    <textarea asp-for="Input.ContactInfo" class="form-control" rows="2" required></textarea>
+                                    <span asp-validation-for="Input.ContactInfo" class="text-danger"></span>
+                                </div>
+                                <div class="col-md-6">
+                                    <label asp-for="Input.SponsorName" class="form-label">
+                                        <i class="fas fa-handshake text-warning me-1"></i> Nhà tài trợ
+                                    </label>
+                                    <input asp-for="Input.SponsorName" class="form-control">
+                                </div>
+                            </div>
+
+                            <hr class="my-4">
+
+                            <!-- Action Buttons -->
+                            <div class="d-flex justify-content-between align-items-center">
+                                <button type="button"
+                                        class="btn btn-delete text-white"
+                                        onclick="confirmDelete()">
+                                    <i class="fas fa-trash-alt me-2"></i>
+                                    Xóa chiến dịch
+                                </button>
+
+                                <div class="d-flex gap-3">
+                                    <a href="/Organization/CampaignDetail?id=@Model.Id" class="btn btn-cancel text-white">
+                                        <i class="fas fa-times me-2"></i>
+                                        Hủy
+                                    </a>
+                                    <button type="submit" class="btn btn-save text-white" id="saveBtn">
+                                        <i class="fas fa-save me-2"></i>
+                                        Lưu thay đổi
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+
+                        <!-- Form xóa riêng -->
+                        <form method="post" asp-page-handler="Delete" id="deleteForm" style="display: none;">
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        // Validate end date > start date
+        const startDate = document.querySelector('[name="Input.StartDate"]');
+        const endDate = document.querySelector('[name="Input.EndDate"]');
+
+        if (startDate && endDate) {
+            startDate.addEventListener('change', function() {
+                endDate.min = this.value;
+            });
+        }
+
+        // Preview ảnh mới khi chọn
+        const imageInput = document.getElementById('imageInput');
+        const newImagePreview = document.getElementById('newImagePreview');
+        const previewImg = document.getElementById('previewImg');
+        const currentImage = document.getElementById('currentImage');
+
+        imageInput.addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                // Kiểm tra kích thước
+                if (file.size > 5 * 1024 * 1024) {
+                    alert('⚠️ Kích thước ảnh không được vượt quá 5MB!');
+                    this.value = '';
+                    newImagePreview.style.display = 'none';
+                    return;
+                }
+
+                // Hiển thị preview ảnh mới
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    previewImg.src = e.target.result;
+                    newImagePreview.style.display = 'block';
+                    // Làm mờ ảnh cũ
+                    if (currentImage) {
+                        currentImage.style.opacity = '0.4';
+                    }
+                };
+                reader.readAsDataURL(file);
+            } else {
+                newImagePreview.style.display = 'none';
+                if (currentImage) {
+                    currentImage.style.opacity = '1';
+                }
+            }
+        });
+
+        // Confirm delete
+        function confirmDelete() {
+            if (confirm('⚠️ Bạn có chắc chắn muốn xóa chiến dịch này không?\n\nHành động này không thể hoàn tác!')) {
+                document.getElementById('deleteForm').submit();
+            }
+        }
+
+        // Auto-dismiss alerts
+        setTimeout(() => {
+            const alerts = document.querySelectorAll('.alert');
+            alerts.forEach(alert => {
+                const bsAlert = new bootstrap.Alert(alert);
+                bsAlert.close();
+            });
+        }, 5000);
+
+        // Debug form submit
+        document.getElementById('updateForm').addEventListener('submit', function(e) {
+            console.log('📝 Form đang được submit...');
+
+            const saveBtn = document.getElementById('saveBtn');
+            saveBtn.disabled = true;
+            saveBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Đang lưu...';
+        });
+    </script>
+}

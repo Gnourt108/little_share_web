@@ -1,0 +1,119 @@
+@page
+@model little_share_fe.Pages.Organization.ReportDetailModel
+@{
+    ViewData["Title"] = "Chi tiết báo cáo";
+}
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-10 mx-auto">
+            @if (Model.Detail != null)
+            {
+                <div class="card">
+                    <div class="card-header bg-info text-white">
+                        <h4><i class="fas fa-file-alt"></i> Chi tiết báo cáo tài chính</h4>
+                    </div>
+                    <div class="card-body">
+                        <!-- Banner -->
+                        @if (!string.IsNullOrEmpty(Model.Detail.BannerImage))
+                        {
+                            <img src="@Model.Detail.BannerImage" class="img-fluid mb-4" alt="Banner" />
+                        }
+
+                        <!-- Thông tin chiến dịch -->
+                        <h5 class="text-primary">@Model.Detail.CampaignName</h5>
+                        <p class="text-muted">
+                            <span class="badge bg-primary">@Model.Detail.CampaignCategory</span>
+                        </p>
+
+                        <table class="table table-borderless">
+                            <tr>
+                                <td width="30%"><strong>Thời gian:</strong></td>
+                                <td>
+                                    @Model.Detail.CampaignStartDate.ToString("dd/MM/yyyy") - 
+                                    @Model.Detail.CampaignEndDate.ToString("dd/MM/yyyy")
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Tổng chi tiêu:</strong></td>
+                                <td class="text-danger fs-5">@Model.Detail.TotalExpense.ToString("N0") đ</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Số TNV tham gia:</strong></td>
+                                <td>@Model.Detail.VolunteersCount người</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Điểm TB/người:</strong></td>
+                                <td>@Model.Detail.AveragePoints điểm</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Cập nhật lần cuối:</strong></td>
+                                <td>@Model.Detail.LastUpdated.ToString("dd/MM/yyyy HH:mm")</td>
+                            </tr>
+                        </table>
+
+                        @if (!string.IsNullOrEmpty(Model.Detail.Description))
+                        {
+                            <hr />
+                            <h6><i class="fas fa-align-left"></i> Mô tả</h6>
+                            <p>@Model.Detail.Description</p>
+                        }
+
+                        <!-- Chi tiết chi tiêu -->
+                        @if (Model.Detail.Expenses != null && Model.Detail.Expenses.Any())
+                        {
+                            <hr />
+                            <h6><i class="fas fa-money-bill-wave"></i> Chi tiết chi tiêu</h6>
+                            <table class="table table-striped">
+                                <thead>
+                                    <tr>
+                                        <th>Danh mục</th>
+                                        <th>Mô tả</th>
+                                        <th class="text-end">Số tiền</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var expense in Model.Detail.Expenses)
+                                    {
+                                        <tr>
+                                            <td>@expense.Category</td>
+                                            <td>@expense.Description</td>
+                                            <td class="text-end">@expense.Amount.ToString("N0") đ</td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        }
+
+                        <!-- Hình ảnh -->
+                        @if (Model.Detail.Images != null && Model.Detail.Images.Any())
+                        {
+                            <hr />
+                            <h6><i class="fas fa-images"></i> Hình ảnh</h6>
+                            <div class="row">
+                                @foreach (var image in Model.Detail.Images)
+                                {
+                                    <div class="col-md-4 mb-3">
+                                        <img src="@image.ImageUrl" class="img-fluid" alt="@image.Caption" />
+                                        @if (!string.IsNullOrEmpty(image.Caption))
+                                        {
+                                            <p class="text-center text-muted small">@image.Caption</p>
+                                        }
+                                    </div>
+                                }
+                            </div>
+                        }
+                    </div>
+                    <div class="card-footer">
+                        <a href="/Organization/Reports" class="btn btn-secondary">
+                            <i class="fas fa-arrow-left"></i> Quay lại
+                        </a>
+                        <a href="/Organization/ReportPdf?id=@Model.Detail.Id" target="_blank" class="btn btn-success">
+                            <i class="fas fa-file-pdf"></i> Xuất PDF
+                        </a>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>

@@ -1,0 +1,2 @@
+wwwroot\.gitkeep
+wwwroot\uploads\avatars\2_20251215144408.jpg

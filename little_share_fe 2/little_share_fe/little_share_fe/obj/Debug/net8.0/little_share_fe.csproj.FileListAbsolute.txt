@@ -1,0 +1,326 @@
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\bin\Debug\net8.0\appsettings.Development.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\bin\Debug\net8.0\appsettings.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.staticwebassets.runtime.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.staticwebassets.endpoints.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.exe
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.deps.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.runtimeconfig.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.pdb
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.GeneratedMSBuildEditorConfig.editorconfig
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.AssemblyInfoInputs.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.AssemblyInfo.cs
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.csproj.CoreCompileInputs.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.MvcApplicationPartsAssemblyInfo.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.RazorAssemblyInfo.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.RazorAssemblyInfo.cs
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\bundle\little_share_fe.styles.css
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\projectbundle\little_share_fe.bundle.scp.css
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.development.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\refint\little_share_fe.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.pdb
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.genruntimeconfig.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\ref\little_share_fe.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.csproj.AssemblyReference.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\little_s.AAC97AE4.Up2Date
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.sourcelink.json
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\appsettings.Development.json
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\appsettings.json
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.staticwebassets.endpoints.json
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.staticwebassets.runtime.json
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.exe
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.deps.json
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.runtimeconfig.json
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.dll
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.pdb
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.csproj.AssemblyReference.cache
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rpswa.dswa.cache.json
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.GeneratedMSBuildEditorConfig.editorconfig
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.AssemblyInfoInputs.cache
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.AssemblyInfo.cs
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.csproj.CoreCompileInputs.cache
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.MvcApplicationPartsAssemblyInfo.cache
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.RazorAssemblyInfo.cache
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.RazorAssemblyInfo.cs
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.sourcelink.json
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rjimswa.dswa.cache.json
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\bundle\little_share_fe.styles.css
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\projectbundle\little_share_fe.bundle.scp.css
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.json
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.development.json
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_s.AAC97AE4.Up2Date
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.dll
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\refint\little_share_fe.dll
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.pdb
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.genruntimeconfig.cache
+F:\UTE\125\lt_webnangcao\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\ref\little_share_fe.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\appsettings.Development.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\appsettings.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.staticwebassets.endpoints.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.staticwebassets.runtime.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.exe
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.deps.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.runtimeconfig.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.pdb
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.csproj.AssemblyReference.cache
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rpswa.dswa.cache.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.GeneratedMSBuildEditorConfig.editorconfig
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.AssemblyInfoInputs.cache
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.AssemblyInfo.cs
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.csproj.CoreCompileInputs.cache
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.MvcApplicationPartsAssemblyInfo.cache
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.RazorAssemblyInfo.cache
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.RazorAssemblyInfo.cs
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.sourcelink.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rjimswa.dswa.cache.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\bundle\little_share_fe.styles.css
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\projectbundle\little_share_fe.bundle.scp.css
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.development.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_s.AAC97AE4.Up2Date
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\refint\little_share_fe.dll
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.pdb
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.genruntimeconfig.cache
+F:\UTE\125\lt_webnangcao\cuoi_ky_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\ref\little_share_fe.dll
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\appsettings.Development.json
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\appsettings.json
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.staticwebassets.runtime.json
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.staticwebassets.endpoints.json
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.exe
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.deps.json
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.runtimeconfig.json
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.dll
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.pdb
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.csproj.AssemblyReference.cache
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.GeneratedMSBuildEditorConfig.editorconfig
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.AssemblyInfoInputs.cache
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.AssemblyInfo.cs
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.csproj.CoreCompileInputs.cache
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.MvcApplicationPartsAssemblyInfo.cache
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.RazorAssemblyInfo.cache
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.RazorAssemblyInfo.cs
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.sourcelink.json
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\bundle\little_share_fe.styles.css
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\projectbundle\little_share_fe.bundle.scp.css
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.json
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.development.json
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_s.AAC97AE4.Up2Date
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.dll
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\refint\little_share_fe.dll
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.pdb
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.genruntimeconfig.cache
+D:\Download\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\ref\little_share_fe.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\appsettings.Development.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\appsettings.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.staticwebassets.endpoints.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.staticwebassets.runtime.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.exe
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.deps.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.runtimeconfig.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.pdb
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.csproj.AssemblyReference.cache
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rpswa.dswa.cache.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.GeneratedMSBuildEditorConfig.editorconfig
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.AssemblyInfoInputs.cache
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.AssemblyInfo.cs
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.csproj.CoreCompileInputs.cache
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.MvcApplicationPartsAssemblyInfo.cache
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.RazorAssemblyInfo.cache
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.RazorAssemblyInfo.cs
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.sourcelink.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rjimswa.dswa.cache.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\bundle\little_share_fe.styles.css
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\projectbundle\little_share_fe.bundle.scp.css
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.development.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_s.AAC97AE4.Up2Date
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\refint\little_share_fe.dll
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.pdb
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.genruntimeconfig.cache
+F:\UTE\125\lt_webnangcao\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\ref\little_share_fe.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\appsettings.Development.json
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\appsettings.json
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.staticwebassets.runtime.json
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.exe
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.deps.json
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.runtimeconfig.json
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.pdb
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.csproj.AssemblyReference.cache
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.GeneratedMSBuildEditorConfig.editorconfig
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.AssemblyInfoInputs.cache
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.AssemblyInfo.cs
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.csproj.CoreCompileInputs.cache
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.MvcApplicationPartsAssemblyInfo.cache
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.RazorAssemblyInfo.cache
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.RazorAssemblyInfo.cs
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.sourcelink.json
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.json
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.development.json
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets\msbuild.little_share_fe.Microsoft.AspNetCore.StaticWebAssets.props
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets\msbuild.build.little_share_fe.props
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.little_share_fe.props
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.little_share_fe.props
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.pack.json
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\bundle\little_share_fe.styles.css
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\projectbundle\little_share_fe.bundle.scp.css
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_s.AAC97AE4.Up2Date
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\refint\little_share_fe.dll
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.pdb
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.genruntimeconfig.cache
+D:\VB\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\ref\little_share_fe.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\appsettings.Development.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\appsettings.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.staticwebassets.runtime.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.staticwebassets.endpoints.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.exe
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.deps.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.runtimeconfig.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.pdb
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.csproj.AssemblyReference.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.GeneratedMSBuildEditorConfig.editorconfig
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.AssemblyInfoInputs.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.AssemblyInfo.cs
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.csproj.CoreCompileInputs.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.MvcApplicationPartsAssemblyInfo.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.RazorAssemblyInfo.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.RazorAssemblyInfo.cs
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.sourcelink.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\bundle\little_share_fe.styles.css
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\projectbundle\little_share_fe.bundle.scp.css
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.development.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\swae.build.ex.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_s.AAC97AE4.Up2Date
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\refint\little_share_fe.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.pdb
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.genruntimeconfig.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\ref\little_share_fe.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\appsettings.Development.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\appsettings.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.staticwebassets.runtime.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.staticwebassets.endpoints.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.exe
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.deps.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.runtimeconfig.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\little_share_fe.pdb
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.csproj.AssemblyReference.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.GeneratedMSBuildEditorConfig.editorconfig
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.AssemblyInfoInputs.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.AssemblyInfo.cs
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.csproj.CoreCompileInputs.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.MvcApplicationPartsAssemblyInfo.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.RazorAssemblyInfo.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.RazorAssemblyInfo.cs
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.sourcelink.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\bundle\little_share_fe.styles.css
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\scopedcss\projectbundle\little_share_fe.bundle.scp.css
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.development.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\swae.build.ex.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_s.AAC97AE4.Up2Date
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\refint\little_share_fe.dll
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.pdb
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\little_share_fe.genruntimeconfig.cache
+E:\UTE\TECNA\YEAR3.1\CSharp\little_share_web\little_share_web\little_share_web\little_share_fe 2\little_share_fe\little_share_fe\obj\Debug\net8.0\ref\little_share_fe.dll

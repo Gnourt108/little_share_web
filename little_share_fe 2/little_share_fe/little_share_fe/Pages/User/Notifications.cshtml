@@ -1,0 +1,55 @@
+﻿@page
+@model little_share_fe.Pages.User.NotificationsModel
+@{
+    ViewData["Title"] = "Thông báo";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4"><i class="fas fa-bell text-warning"></i> Thông báo</h2>
+
+    @if (!Model.Notifications.Any())
+    {
+        <div class="text-center py-5">
+            <i class="fas fa-bell-slash fa-4x text-muted mb-3"></i>
+            <h4 class="text-muted">Không có thông báo mới</h4>
+        </div>
+    }
+    else
+    {
+        @foreach (var notif in Model.Notifications)
+        {
+            <div class="card mb-3 @(notif.IsRead ? "" : "border-primary")">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-start">
+                        <div class="flex-grow-1">
+                            <h5 class="card-title">
+                                @if (!notif.IsRead)
+                                {
+                                    <span class="badge bg-primary me-2">Mới</span>
+                                }
+                                @if (notif.Type == "Approved")
+                                {
+                                    <i class="fas fa-check-circle text-success"></i>
+                                }
+                                @notif.Title
+                            </h5>
+                            <p class="card-text">@notif.Message</p>
+                            <small class="text-muted">
+                                <i class="fas fa-clock"></i> @notif.CreatedAt.ToString("dd/MM/yyyy HH:mm")
+                            </small>
+                        </div>
+                        @if (!notif.IsRead)
+                        {
+                            <form method="post" asp-page-handler="MarkRead">
+                                <input type="hidden" name="id" value="@notif.Id" />
+                                <button type="submit" class="btn btn-sm btn-outline-primary">
+                                    <i class="fas fa-check"></i> Đánh dấu đã đọc
+                                </button>
+                            </form>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+    }
+</div>

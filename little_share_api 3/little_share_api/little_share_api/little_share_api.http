@@ -1,0 +1,49 @@
+@little_share_api_HostAddress = http://localhost:5005
+
+GET {{little_share_api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+# Test network info for QR codes
+GET {{little_share_api_HostAddress}}/api/network/ip-info
+Accept: application/json
+
+###
+
+# Test QR code generation
+GET {{little_share_api_HostAddress}}/api/network/test-qr/CAMP-1-USER-123-TEST
+Accept: application/json
+
+###
+
+# Test get registration by QR code
+GET {{little_share_api_HostAddress}}/api/campaigns/registrations/by-qrcode/CAMP-1-USER-123-TEST
+Accept: application/json
+
+###
+# Test user images - Debug endpoint
+GET {{little_share_api_HostAddress}}/api/campaigns/test-users
+Accept: application/json
+
+###
+
+# Test campaign registrations with images
+GET {{little_share_api_HostAddress}}/api/campaigns/1/registrations?status=pending
+Accept: application/json
+Authorization: Bearer YOUR_TOKEN_HERE
+
+###
+
+# Test campaign registrations approved with images
+GET {{little_share_api_HostAddress}}/api/campaigns/1/registrations?status=approved
+Accept: application/json
+Authorization: Bearer YOUR_TOKEN_HERE
+
+###
+# Update test images for users
+POST {{little_share_api_HostAddress}}/api/campaigns/update-test-images
+Accept: application/json
+Content-Type: application/json
+
+###

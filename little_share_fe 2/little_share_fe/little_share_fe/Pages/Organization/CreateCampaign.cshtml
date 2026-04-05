@@ -1,0 +1,247 @@
+﻿@page
+@model little_share_fe.Pages.Organization.CreateCampaignModel
+@{
+    ViewData["Title"] = "Tạo chiến dịch mới";
+}
+
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-lg-10 offset-lg-1">
+            <div class="card shadow-lg">
+                <div class="card-header bg-primary text-white">
+                    <h3 class="mb-0">
+                        <i class="fas fa-plus-circle"></i> Tạo chiến dịch thiện nguyện mới
+                    </h3>
+                </div>
+                <div class="card-body p-4">
+                    @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+                    {
+                        <div class="alert alert-danger alert-dismissible fade show">
+                            <i class="fas fa-exclamation-circle"></i> @Model.ErrorMessage
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    }
+
+                    <form method="post" enctype="multipart/form-data">
+                        <!-- Basic Information -->
+                        <h5 class="text-primary mb-3">
+                            <i class="fas fa-info-circle"></i> Thông tin cơ bản
+                        </h5>
+
+                        <div class="row mb-3">
+                            <div class="col-md-8">
+                                <label asp-for="Input.Title" class="form-label fw-bold">
+                                    <i class="fas fa-heading"></i> Tên chiến dịch *
+                                </label>
+                                <input asp-for="Input.Title" class="form-control" required
+                                       placeholder="VD: Cùng Em Đến Trường - Mùa Đông Ấm">
+                            </div>
+                            <div class="col-md-4">
+                                <label asp-for="Input.Category" class="form-label fw-bold">
+                                    <i class="fas fa-tags"></i> Lĩnh vực *
+                                </label>
+                                <select asp-for="Input.Category" class="form-select" required>
+                                    <option value="">-- Chọn lĩnh vực --</option>
+                                    <option value="Giáo dục">Giáo dục</option>
+                                    <option value="Nấu ăn">Nấu ăn</option>
+                                    <option value="Môi trường">Môi trường</option>
+                                    <option value="Y tế">Y tế</option>
+                                    <option value="Khẩn cấp">Khẩn cấp</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Input.Description" class="form-label fw-bold">
+                                <i class="fas fa-align-left"></i> Mô tả chiến dịch *
+                            </label>
+                            <textarea asp-for="Input.Description" class="form-control" rows="4" required
+                                      placeholder="Mô tả chi tiết về chiến dịch, mục đích, ý nghĩa..."></textarea>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label fw-bold">
+                                <i class="fas fa-image"></i> Ảnh đại diện *
+                            </label>
+                            <input asp-for="ImageFile" type="file" class="form-control"
+                                   accept="image/*" required id="imageInput">
+                            <small class="text-muted">Chọn ảnh từ máy tính (JPG, PNG, tối đa 5MB)</small>
+
+                            <!-- Preview ảnh -->
+                            <div id="imagePreview" class="mt-3" style="display: none;">
+                                <img id="previewImg" src="" alt="Preview"
+                                     class="img-thumbnail" style="max-height: 200px;">
+                            </div>
+                        </div>
+
+                        <hr>
+
+                        <!-- Time & Location -->
+                        <h5 class="text-primary mb-3">
+                            <i class="fas fa-map-marker-alt"></i> Thời gian và địa điểm
+                        </h5>
+
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label asp-for="Input.StartDate" class="form-label fw-bold">
+                                    <i class="fas fa-calendar-plus"></i> Ngày bắt đầu *
+                                </label>
+                                <input asp-for="Input.StartDate" type="datetime-local" class="form-control" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label asp-for="Input.EndDate" class="form-label fw-bold">
+                                    <i class="fas fa-calendar-check"></i> Ngày kết thúc *
+                                </label>
+                                <input asp-for="Input.EndDate" type="datetime-local" class="form-control" required>
+                            </div>
+                        </div>
+
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label asp-for="Input.Location" class="form-label fw-bold">
+                                    <i class="fas fa-map"></i> Địa điểm *
+                                </label>
+                                <input asp-for="Input.Location" class="form-control" required
+                                       placeholder="VD: Mường Nhé, Điện Biên">
+                            </div>
+                            <div class="col-md-6">
+                                <label asp-for="Input.DetailedLocation" class="form-label fw-bold">
+                                    <i class="fas fa-location-arrow"></i> Địa điểm cụ thể *
+                                </label>
+                                <input asp-for="Input.DetailedLocation" class="form-control" required
+                                       placeholder="Điểm tập trung, cách di chuyển...">
+                            </div>
+                        </div>
+
+                        <hr>
+
+                        <!-- Volunteers & Points -->
+                        <h5 class="text-primary mb-3">
+                            <i class="fas fa-users"></i> Tình nguyện viên
+                        </h5>
+
+                        <div class="row mb-3">
+                            <div class="col-md-4">
+                                <label asp-for="Input.MaxVolunteers" class="form-label fw-bold">
+                                    <i class="fas fa-user-friends"></i> Số lượng TNV *
+                                </label>
+                                <input asp-for="Input.MaxVolunteers" type="number" class="form-control"
+                                       min="1" required>
+                            </div>
+                            <div class="col-md-4">
+                                <label asp-for="Input.PointsReward" class="form-label fw-bold">
+                                    <i class="fas fa-coins"></i> Điểm thưởng *
+                                </label>
+                                <input asp-for="Input.PointsReward" type="number" class="form-control"
+                                       min="0" required>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label fw-bold d-block">
+                                    <i class="fas fa-exclamation-triangle"></i> Tình trạng
+                                </label>
+                                <div class="form-check form-switch mt-2">
+                                    <input asp-for="Input.IsUrgent" class="form-check-input" type="checkbox">
+                                    <label asp-for="Input.IsUrgent" class="form-check-label">
+                                        Đánh dấu là KHẨN CẤP
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Input.Requirements" class="form-label fw-bold">
+                                <i class="fas fa-clipboard-list"></i> Yêu cầu với tình nguyện viên *
+                            </label>
+                            <textarea asp-for="Input.Requirements" class="form-control" rows="3" required
+                                      placeholder="Sức khỏe, kỹ năng, kinh nghiệm cần có..."></textarea>
+                        </div>
+
+                        <div class="mb-4">
+                            <label asp-for="Input.NeededItems" class="form-label fw-bold">
+                                <i class="fas fa-box"></i> Đồ dùng cần chuẩn bị
+                            </label>
+                            <textarea asp-for="Input.NeededItems" class="form-control" rows="2"
+                                      placeholder="Áo mưa, găng tay, nước uống..."></textarea>
+                        </div>
+
+                        <hr>
+
+                        <!-- Contact & Sponsor -->
+                        <h5 class="text-primary mb-3">
+                            <i class="fas fa-phone"></i> Liên hệ và tài trợ
+                        </h5>
+
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <label asp-for="Input.ContactInfo" class="form-label fw-bold">
+                                    <i class="fas fa-address-card"></i> Thông tin liên hệ *
+                                </label>
+                                <textarea asp-for="Input.ContactInfo" class="form-control" rows="2" required
+                                          placeholder="Tên, SĐT, Email người liên hệ"></textarea>
+                            </div>
+                            <div class="col-md-6">
+                                <label asp-for="Input.SponsorName" class="form-label fw-bold">
+                                    <i class="fas fa-handshake"></i> Nhà tài trợ (nếu có)
+                                </label>
+                                <input asp-for="Input.SponsorName" class="form-control"
+                                       placeholder="Tên nhà tài trợ hoặc đối tác">
+                            </div>
+                        </div>
+
+                        <hr class="my-4">
+
+                        <!-- Action Buttons -->
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                            <a href="/Organization/Campaigns" class="btn btn-secondary btn-lg">
+                                <i class="fas fa-times"></i> Hủy
+                            </a>
+                            <button type="submit" class="btn btn-primary btn-lg px-5">
+                                <i class="fas fa-check"></i> Tạo chiến dịch
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Validate end date > start date
+        const startDate = document.querySelector('[name="Input.StartDate"]');
+        const endDate = document.querySelector('[name="Input.EndDate"]');
+
+        startDate.addEventListener('change', function() {
+            endDate.min = this.value;
+        });
+
+        // Preview ảnh khi chọn file
+        const imageInput = document.getElementById('imageInput');
+        const imagePreview = document.getElementById('imagePreview');
+        const previewImg = document.getElementById('previewImg');
+
+        imageInput.addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                // Kiểm tra kích thước file (5MB)
+                if (file.size > 5 * 1024 * 1024) {
+                    alert('Kích thước ảnh không được vượt quá 5MB!');
+                    this.value = '';
+                    imagePreview.style.display = 'none';
+                    return;
+                }
+
+                // Hiển thị preview
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    previewImg.src = e.target.result;
+                    imagePreview.style.display = 'block';
+                };
+                reader.readAsDataURL(file);
+            } else {
+                imagePreview.style.display = 'none';
+            }
+        });
+    </script>
+}

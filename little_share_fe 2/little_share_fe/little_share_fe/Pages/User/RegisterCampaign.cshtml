@@ -1,0 +1,230 @@
+﻿@page
+@model little_share_fe.Pages.User.RegisterCampaignModel
+@{
+    ViewData["Title"] = "Đăng ký chiến dịch";
+}
+
+<!-- Success Modal -->
+@if (Model.ShowSuccess)
+{
+    <div class="modal show d-block" style="background: rgba(0,0,0,0.5);" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title">
+                        <i class="fas fa-check-circle"></i> Đăng ký thành công!
+                    </h5>
+                </div>
+                <div class="modal-body text-center">
+                    <div class="mb-4">
+                        <div style="background: #f8f9fa; padding: 30px; border-radius: 10px;">
+                            <!-- Hiển thị QR Code Image -->
+                            <img src="@Model.QRCodeImageUrl" alt="QR Code" class="img-fluid mb-3" style="max-width: 300px;">
+                            <p class="fw-bold mb-2">Mã QR của bạn:</p>
+                            <code class="fs-6 user-select-all">@Model.QRCode</code>
+                        </div>
+                    </div>
+                    <div class="alert alert-info">
+                        <i class="fas fa-info-circle"></i>
+                        <strong>Hướng dẫn sử dụng:</strong>
+                        <ul class="text-start mt-2 mb-0">
+                            <li>Chụp ảnh hoặc lưu mã QR này</li>
+                            <li>Khi đến điểm tham gia, cho tổ chức quét mã QR</li>
+                            <li>Hoặc bạn có thể tự quét bằng camera điện thoại để xác nhận</li>
+                        </ul>
+                    </div>
+                    <div class="alert alert-warning">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        Đăng ký của bạn đang chờ tổ chức xét duyệt.
+                        Bạn sẽ nhận được thông báo khi được phê duyệt.
+                    </div>
+
+                    <!-- Download QR Code Button -->
+                    <button onclick="downloadQR()" class="btn btn-outline-primary mb-2">
+                        <i class="fas fa-download"></i> Tải xuống QR Code
+                    </button>
+                </div>
+                <div class="modal-footer">
+                    <a href="/User/MySchedule" class="btn btn-primary">
+                        <i class="fas fa-calendar"></i> Xem lịch của tôi
+                    </a>
+                    <a href="/User/Home" class="btn btn-secondary">
+                        <i class="fas fa-home"></i> Về trang chủ
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+@if (Model.Campaign == null)
+{
+    <div class="container mt-5 text-center">
+        <div class="alert alert-danger">
+            <i class="fas fa-exclamation-circle fa-3x mb-3"></i>
+            <h4>Không tìm thấy chiến dịch</h4>
+            <a href="/User/Home" class="btn btn-primary mt-3">Quay về trang chủ</a>
+        </div>
+    </div>
+}
+else
+{
+    <div class="container mt-4">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <!-- Header -->
+                <div class="card mb-4 border-0 bg-primary text-white">
+                    <div class="card-body">
+                        <h3 class="mb-2">
+                            <i class="fas fa-user-plus"></i> Đăng ký: @Model.RoleName
+                        </h3>
+                        <p class="mb-0">@Model.Campaign.Title</p>
+                    </div>
+                </div>
+
+                @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+                {
+                    <div class="alert alert-danger alert-dismissible fade show">
+                        <i class="fas fa-exclamation-circle"></i> @Model.ErrorMessage
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+                }
+
+                <!-- Registration Form -->
+                <div class="card">
+                    <div class="card-body">
+                        <form method="post">
+                            <!-- Select Date -->
+                            <div class="mb-4">
+                                <label asp-for="Input.SelectedDate" class="form-label fw-bold">
+                                    <i class="fas fa-calendar-day"></i> Chọn ngày tham gia
+                                    <span class="text-danger">*</span>
+                                </label>
+                                <input asp-for="Input.SelectedDate" type="date" class="form-control form-control-lg"
+                                       min="@Model.Campaign.StartDate.ToString("yyyy-MM-dd")"
+                                       max="@Model.Campaign.EndDate.ToString("yyyy-MM-dd")" required>
+                                <small class="text-muted">
+                                    Chiến dịch diễn ra từ @Model.Campaign.StartDate.ToString("dd/MM/yyyy")
+                                    đến @Model.Campaign.EndDate.ToString("dd/MM/yyyy")
+                                </small>
+                            </div>
+
+                            <!-- Select Shift -->
+                            <div class="mb-4">
+                                <label asp-for="Input.Shift" class="form-label fw-bold">
+                                    <i class="fas fa-clock"></i> Chọn ca làm việc
+                                    <span class="text-danger">*</span>
+                                </label>
+                                <select asp-for="Input.Shift" class="form-select form-select-lg" required>
+                                    <option value="">-- Chọn ca làm việc --</option>
+                                    <option value="08:00-12:00">Sáng (08:00 - 12:00)</option>
+                                    <option value="12:00-17:00">Chiều (12:00 - 17:00)</option>
+                                    <option value="17:00-21:00">Tối (17:00 - 21:00)</option>
+                                    <option value="08:00-17:00">Cả ngày (08:00 - 17:00)</option>
+                                    <option value="08:00-21:00">Suốt ngày (08:00 - 21:00)</option>
+                                </select>
+                            </div>
+
+                            <!-- Notes -->
+                            <div class="mb-4">
+                                <label asp-for="Input.Notes" class="form-label fw-bold">
+                                    <i class="fas fa-comment"></i> Ghi chú (nếu có)
+                                </label>
+                                <textarea asp-for="Input.Notes" class="form-control" rows="4"
+                                          placeholder="Ví dụ: Tôi có kinh nghiệm làm việc với trẻ em, có xe riêng..."></textarea>
+                            </div>
+
+                            <!-- Confirmation Info -->
+                            <div class="card bg-light mb-4">
+                                <div class="card-body">
+                                    <h5 class="card-title">
+                                        <i class="fas fa-check-circle text-success"></i> Xác nhận thông tin
+                                    </h5>
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <p class="mb-2">
+                                                <strong>Vai trò:</strong><br>
+                                                <span class="badge bg-primary fs-6">@Model.RoleName</span>
+                                            </p>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <p class="mb-2">
+                                                <strong>Điểm thưởng:</strong><br>
+                                                <span class="badge bg-warning text-dark fs-6">
+                                                    <i class="fas fa-coins"></i> +@Model.Campaign.PointsReward điểm
+                                                </span>
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <hr>
+                                    <p class="mb-0 text-muted small">
+                                        <i class="fas fa-info-circle"></i>
+                                        Sau khi đăng ký, tổ chức sẽ xem xét và phê duyệt đăng ký của bạn.
+                                        Bạn sẽ nhận được thông báo qua hệ thống.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Action Buttons -->
+                            <div class="d-grid gap-2">
+                                <button type="submit" class="btn btn-success btn-lg">
+                                    <i class="fas fa-check"></i> Xác nhận đăng ký
+                                </button>
+                                <a href="/User/CampaignDetails?id=@Model.CampaignId" class="btn btn-outline-secondary">
+                                    <i class="fas fa-arrow-left"></i> Quay lại
+                                </a>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+@section Scripts {
+    <script>
+        // Close modal on click outside
+        document.addEventListener('DOMContentLoaded', function() {
+            const modal = document.querySelector('.modal.show');
+            if (modal) {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === modal) {
+                        window.location.href = '/User/MySchedule';
+                    }
+                });
+            }
+
+            // Set default date to today or campaign start date
+            const dateInput = document.querySelector('input[type="date"]');
+            if (dateInput && !dateInput.value) {
+                const today = new Date().toISOString().split('T')[0];
+                const minDate = dateInput.min;
+                dateInput.value = today >= minDate ? today : minDate;
+            }
+        });
+
+        // Download QR Code
+        function downloadQR() {
+            const qrImageUrl = '@Model.QRCodeImageUrl';
+            const qrCode = '@Model.QRCode';
+
+            fetch(qrImageUrl)
+                .then(response => response.blob())
+                .then(blob => {
+                    const url = window.URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = `QR_${qrCode}.png`;
+                    document.body.appendChild(a);
+                    a.click();
+                    window.URL.revokeObjectURL(url);
+                    document.body.removeChild(a);
+                })
+                .catch(err => {
+                    console.error('Error downloading QR code:', err);
+                    alert('Không thể tải xuống QR code. Vui lòng chụp ảnh màn hình.');
+                });
+        }
+    </script>
+}

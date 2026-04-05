@@ -1,0 +1,248 @@
+﻿@page
+@model little_share_fe.Pages.Organization.AttendanceModel
+@inject IConfiguration Configuration
+@{
+    ViewData["Title"] = "Điểm danh";
+    var apiUrl = Configuration["ApiSettings:BaseUrl"];
+}
+
+<div class="container-fluid mt-4">
+    <h2 class="mb-4">
+        <i class="fas fa-clipboard-check text-success"></i> Điểm danh tình nguyện viên
+    </h2>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <i class="fas fa-check-circle"></i> @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            <i class="fas fa-exclamation-circle"></i> @TempData["ErrorMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <!-- Select Campaign -->
+    <div class="card mb-4">
+        <div class="card-header bg-primary text-white">
+            <h5 class="mb-0"><i class="fas fa-list"></i> Chọn chiến dịch đang diễn ra</h5>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                @foreach (var campaign in Model.OngoingCampaigns)
+                {
+                    <div class="col-md-4 mb-3">
+                        <a href="/Organization/Attendance?campaignId=@campaign.Id"
+                           class="card text-decoration-none @(Model.CampaignId == campaign.Id ? "border-primary" : "")">
+                            <div class="card-body">
+                                <h5 class="card-title">@campaign.Title</h5>
+                                <p class="text-muted mb-0">
+                                    <i class="fas fa-calendar"></i> @campaign.StartDate.ToString("dd/MM/yyyy") - @campaign.EndDate.ToString("dd/MM/yyyy")
+                                </p>
+                            </div>
+                        </a>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+
+    @if (Model.CampaignId.HasValue)
+    {
+        <!-- QR Scanner -->
+        <div class="card mb-4">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0"><i class="fas fa-qrcode"></i> Quét mã QR</h5>
+            </div>
+            <div class="card-body">
+                <form method="post" asp-page-handler="ScanQR" asp-route-campaignId="@Model.CampaignId">
+                    <div class="row align-items-end">
+                        <div class="col-md-8">
+                            <label class="form-label">Nhập mã QR hoặc quét từ camera</label>
+                            <input asp-for="QRCodeInput" class="form-control form-control-lg"
+                                   placeholder="CAMP-1-USER-1-ABC123" required>
+                        </div>
+                        <div class="col-md-4">
+                            <button type="submit" class="btn btn-success btn-lg w-100">
+                                <i class="fas fa-check"></i> Xác nhận điểm danh
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        @if (Model.ShowQRResult && Model.QRResult != null)
+        {
+            <div class="alert alert-success alert-dismissible fade show">
+                <h5 class="alert-heading">
+                    <i class="fas fa-check-circle"></i> Điểm danh thành công!
+                </h5>
+                <hr>
+                <div class="d-flex align-items-center mb-2">
+                    @if (!string.IsNullOrEmpty(Model.QRResult.VolunteerImage))
+                    {
+                        <img src="@Model.QRResult.VolunteerImage"
+                             alt="Ảnh @Model.QRResult.VolunteerName"
+                             class="rounded-circle me-3 border border-2 border-success"
+                             style="width: 60px; height: 60px; object-fit: cover;"
+                             onerror="this.onerror=null; this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <!-- Fallback nếu ảnh không load được -->
+                        <div class="rounded-circle bg-success text-white d-none align-items-center justify-content-center me-3 border border-2 border-success"
+                             style="width: 60px; height: 60px; font-size: 1.5rem;">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="rounded-circle bg-success text-white d-flex align-items-center justify-content-center me-3 border border-2 border-success"
+                             style="width: 60px; height: 60px; font-size: 1.5rem;">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    }
+                    <div>
+                        <p class="mb-1"><strong>Tình nguyện viên:</strong> @Model.QRResult.VolunteerName</p>
+                    </div>
+                </div>
+                <p class="mb-1"><strong>Vai trò:</strong> @Model.QRResult.RoleName</p>
+                <p class="mb-0"><strong>Ca làm việc:</strong> @Model.QRResult.Shift</p>
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+        }
+
+        <!-- Attendance List -->
+        <div class="card">
+            <div class="card-header bg-info text-white">
+                <h5 class="mb-0"><i class="fas fa-list-check"></i> Danh sách điểm danh</h5>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-hover">
+                        <thead>
+                            <tr>
+                                <th>Tình nguyện viên</th>
+                                <th>Liên hệ</th>                    <!-- ✅ THÊM CỘT LIÊN HỆ -->
+                                <th>Vai trò</th>
+                                <th>Ngày tham gia</th>
+                                <th>Ca làm việc</th>
+                                <th>Trạng thái</th>
+                                <th>Thời gian điểm danh</th>
+                                <th>Hành động</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (Model.Attendances.Count == 0)
+                            {
+                                <tr>
+                                    <td colspan="8" class="text-center text-muted py-4">
+                                        <i class="fas fa-inbox fa-3x mb-3 d-block"></i>
+                                        Chưa có tình nguyện viên nào được duyệt
+                                    </td>
+                                </tr>
+                            }
+                            @foreach (var item in Model.Attendances)
+                            {
+                                <tr>
+                                    <td>
+                                        <div class="d-flex align-items-center">
+                                            @if (!string.IsNullOrEmpty(item.VolunteerImage))
+                                            {
+                                                <img src="@(apiUrl)@item.VolunteerImage"
+                                                     alt="Ảnh @item.VolunteerName"
+                                                     class="rounded-circle me-3 border border-2 border-primary"
+                                                     style="width: 50px; height: 50px; object-fit: cover;"
+                                                     onerror="this.onerror=null; this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                                <!-- Fallback nếu ảnh không load được -->
+                                                <div class="rounded-circle bg-primary text-white d-none align-items-center justify-content-center me-3 border border-2 border-primary"
+                                                     style="width: 50px; height: 50px; font-size: 1.2rem;">
+                                                    <i class="fas fa-user"></i>
+                                                </div>
+                                            }
+                                            else
+                                            {
+                                                <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center me-3 border border-2 border-primary"
+                                                     style="width: 50px; height: 50px; font-size: 1.2rem;">
+                                                    <i class="fas fa-user"></i>
+                                                </div>
+                                            }
+                                            <div>
+                                                <strong>@item.VolunteerName</strong>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div>
+                                            @if (!string.IsNullOrEmpty(item.Email))
+                                            {
+                                                <small class="text-muted d-block">
+                                                    <i class="fas fa-envelope"></i> @item.Email
+                                                </small>
+                                            }
+                                            @if (!string.IsNullOrEmpty(item.PhoneNumber))
+                                            {
+                                                <small class="text-muted d-block">
+                                                    <i class="fas fa-phone"></i> @item.PhoneNumber
+                                                </small>
+                                            }
+                                        </div>
+                                    </td>
+                                    <td><span class="badge bg-primary">@item.RoleName</span></td>
+                                    <td>@item.SelectedDate.ToString("dd/MM/yyyy")</td>
+                                    <td>@item.Shift</td>
+                                    <td>
+                                        @if (item.IsAttended)
+                                        {
+                                            <span class="badge bg-success">
+                                                <i class="fas fa-check"></i> Đã điểm danh
+                                            </span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-warning text-dark">
+                                                <i class="fas fa-clock"></i> Chưa điểm danh
+                                            </span>
+                                        }
+                                    </td>
+                                    <td>
+                                        @if (item.AttendanceTime.HasValue)
+                                        {
+                                            <small class="text-muted">
+                                                @item.AttendanceTime.Value.ToString("dd/MM/yyyy HH:mm")
+                                            </small>
+                                        }
+                                        else
+                                        {
+                                            <span class="text-muted">-</span>
+                                        }
+                                    </td>
+                                    <td>
+                                        @if (!item.IsAttended)
+                                        {
+                                            <form method="post" asp-page-handler="Attend" asp-route-campaignId="@Model.CampaignId" class="d-inline">
+                                                <input type="hidden" name="id" value="@item.Id" />
+                                                <button type="submit" class="btn btn-success btn-sm">
+                                                    <i class="fas fa-check"></i> Điểm danh
+                                                </button>
+                                            </form>
+                                        }
+                                        else
+                                        {
+                                            <button class="btn btn-secondary btn-sm" disabled>
+                                                <i class="fas fa-check-double"></i> Đã xong
+                                            </button>
+                                        }
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    }
+</div>

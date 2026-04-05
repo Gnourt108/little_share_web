@@ -1,0 +1,126 @@
+﻿@page
+@model little_share_fe.Pages.Organization.DonationsManagementModel
+@{
+    ViewData["Title"] = "Quản lý quyên góp";
+}
+
+<div class="container-fluid mt-4">
+    <h2 class="mb-4">
+        <i class="fas fa-hand-holding-heart text-danger"></i> Quản lý quyên góp
+    </h2>
+
+    @if (!string.IsNullOrEmpty(Model.DebugMessage))
+    {
+        <div class="alert alert-warning">
+            <strong>Debug:</strong> @Model.DebugMessage
+        </div>
+    }
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <i class="fas fa-check-circle"></i> @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            <i class="fas fa-exclamation-circle"></i> @TempData["ErrorMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <div class="card">
+        <div class="card-header bg-primary text-white">
+            <h5 class="mb-0"><i class="fas fa-list"></i> Danh sách quyên góp</h5>
+        </div>
+        <div class="card-body">
+            @if (Model.Donations.Any())
+            {
+                <div class="table-responsive">
+                    <table class="table table-hover">
+                        <thead>
+                            <tr>
+                                <th>Người quyên góp</th>
+                                <th>Loại</th>
+                                <th>Danh mục</th>
+                                <th>Số lượng</th>
+                                <th>Tình trạng</th>
+                                <th>Điểm</th>
+                                <th>Ngày quyên góp</th>
+                                <th>Trạng thái</th>
+                                <th>Hành động</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var donation in Model.Donations)
+                            {
+                                <tr id="donation-row-@donation.Id">
+                                    <td><strong>@donation.UserName</strong></td>
+                                    <td><span class="badge bg-primary">@donation.DonationType</span></td>
+                                    <td>@donation.Category</td>
+                                    <td>@donation.Quantity</td>
+                                    <td>@donation.Condition</td>
+                                    <td><span class="badge bg-warning text-dark">+@donation.EstimatedPoints</span></td>
+                                    <td>@donation.DonatedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                                    <td>
+                                        @if (donation.Status == "Pending")
+                                        {
+                                            <span class="badge bg-warning">Chờ xác nhận</span>
+                                        }
+                                        else if (donation.Status == "Confirmed")
+                                        {
+                                            <span class="badge bg-success">Đã xác nhận</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-danger">Đã từ chối</span>
+                                        }
+                                    </td>
+                                    <td>
+                                        @if (donation.Status == "Pending")
+                                        {
+                                            <div class="btn-group" role="group">
+                                                <form method="post" asp-page-handler="Confirm" style="display: inline;">
+                                                    <input type="hidden" name="id" value="@donation.Id" />
+                                                    <button type="submit"
+                                                            class="btn btn-success btn-sm"
+                                                            onclick="return confirm('Xác nhận quyên góp từ @donation.UserName (+@donation.EstimatedPoints điểm)?')">
+                                                        <i class="fas fa-check"></i> Xác nhận
+                                                    </button>
+                                                </form>
+
+                                                <form method="post" asp-page-handler="Reject" style="display: inline; margin-left: 5px;">
+                                                    <input type="hidden" name="id" value="@donation.Id" />
+                                                    <button type="submit"
+                                                            class="btn btn-danger btn-sm"
+                                                            onclick="return confirm('Từ chối quyên góp từ @donation.UserName?')">
+                                                        <i class="fas fa-times"></i> Từ chối
+                                                    </button>
+                                                </form>
+                                            </div>
+                                        }
+                                        else
+                                        {
+                                            <span class="text-muted">
+                                                <i class="fas fa-check-circle"></i> Đã xử lý
+                                            </span>
+                                        }
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+            else
+            {
+                <div class="alert alert-info">
+                    <i class="fas fa-info-circle"></i> Chưa có quyên góp nào.
+                </div>
+            }
+        </div>
+    </div>
+</div>

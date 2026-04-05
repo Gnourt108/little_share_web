@@ -1,0 +1,107 @@
+@page
+@model little_share_fe.Pages.Public.ConfirmRewardModel
+@{
+    ViewData["Title"] = "Xác nhận nhận quà";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-header bg-primary text-white">
+                    <h4 class="mb-0">
+                        <i class="fas fa-gift me-2"></i>
+                        Xác nhận nhận quà
+                    </h4>
+                </div>
+                <div class="card-body">
+                    @if (string.IsNullOrEmpty(Model.QRCode))
+                    {
+                        <div class="alert alert-warning">
+                            <i class="fas fa-exclamation-triangle me-2"></i>
+                            Không tìm thấy mã QR. Vui lòng quét lại mã QR từ ứng dụng.
+                        </div>
+                    }
+                    else if (Model.Reward == null)
+                    {
+                        <div class="alert alert-danger">
+                            <i class="fas fa-times-circle me-2"></i>
+                            Không tìm thấy thông tin đổi quà với mã QR này.
+                        </div>
+                    }
+                    else if (Model.ShowSuccess)
+                    {
+                        <div class="alert alert-success">
+                            <i class="fas fa-check-circle me-2"></i>
+                            <strong>Xác nhận thành công!</strong> Quà đã được giao cho người dùng.
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-6">
+                                <strong>Người nhận:</strong> @Model.Reward.UserName
+                            </div>
+                            <div class="col-md-6">
+                                <strong>Quà tặng:</strong> @Model.Reward.RewardName
+                            </div>
+                        </div>
+                        <div class="row mt-2">
+                            <div class="col-md-6">
+                                <strong>Điểm đã sử dụng:</strong> @Model.Reward.PointsUsed
+                            </div>
+                            <div class="col-md-6">
+                                <strong>Thời gian:</strong> @Model.Reward.ExchangedAt.ToString("dd/MM/yyyy HH:mm")
+                            </div>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="mb-4">
+                            <h5>Thông tin đổi quà</h5>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <strong>Người nhận:</strong> @Model.Reward.UserName
+                                </div>
+                                <div class="col-md-6">
+                                    <strong>Quà tặng:</strong> @Model.Reward.RewardName
+                                </div>
+                            </div>
+                            <div class="row mt-2">
+                                <div class="col-md-6">
+                                    <strong>Điểm sử dụng:</strong> @Model.Reward.PointsUsed
+                                </div>
+                                <div class="col-md-6">
+                                    <strong>Trạng thái:</strong> 
+                                    <span class="badge bg-@(Model.Reward.Status == "Approved" ? "success" : "warning")">
+                                        @Model.Reward.Status
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        @if (Model.Reward.Status == "Approved")
+                        {
+                            <form method="post">
+                                <input type="hidden" asp-for="QRCode" />
+                                <div class="alert alert-info">
+                                    <i class="fas fa-info-circle me-2"></i>
+                                    Xác nhận rằng người dùng đã nhận được quà tặng này.
+                                </div>
+                                <button type="submit" class="btn btn-success btn-lg">
+                                    <i class="fas fa-check me-2"></i>
+                                    Xác nhận đã giao quà
+                                </button>
+                            </form>
+                        }
+                        else
+                        {
+                            <div class="alert alert-warning">
+                                <i class="fas fa-clock me-2"></i>
+                                Yêu cầu đổi quà này chưa được phê duyệt.
+                            </div>
+                        }
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

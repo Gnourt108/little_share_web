@@ -1,0 +1,631 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\controllers\\rewardscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\controllers\\rewardscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\controllers\\networkcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\controllers\\networkcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\controllers\\donationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\controllers\\donationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\controllers\\campaignscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\controllers\\campaignscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\models\\donation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\models\\donation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\models\\reward.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\models\\reward.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\service\\campaignservice\\campaignservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\service\\campaignservice\\campaignservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\service\\campaignservice\\icampaignservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\service\\campaignservice\\icampaignservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\dtos\\campaigndto\\registercampaigndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\dtos\\campaigndto\\registercampaigndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\dtos\\campaigndto\\registercampaignresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\dtos\\campaigndto\\registercampaignresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\dtos\\campaigndto\\registrationbyqrdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\dtos\\campaigndto\\registrationbyqrdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\dtos\\campaigndto\\registrationdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\dtos\\campaigndto\\registrationdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\dtos\\campaigndto\\createcampaigndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\dtos\\campaigndto\\createcampaigndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\dtos\\campaigndto\\campaignroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\dtos\\campaigndto\\campaignroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\dtos\\campaigndto\\campaigndetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\dtos\\campaigndto\\campaigndetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\models\\campaignregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\models\\campaignregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\models\\campaignrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\models\\campaignrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\models\\rewardexchange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\models\\rewardexchange.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\models\\campaign.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\models\\campaign.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\service\\authservice\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\service\\authservice\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\models\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\models\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\models\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\models\\reportexpense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\models\\reportexpense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\models\\reportimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\models\\reportimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\service\\notificationservice\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\service\\notificationservice\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\service\\notificationservice\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\service\\notificationservice\\inotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\service\\donationservice\\donationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\service\\donationservice\\donationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\service\\donationservice\\idonationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\service\\donationservice\\idonationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\dtos\\donationdto\\donationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\dtos\\donationdto\\donationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|e:\\ute\\tecna\\year3.1\\csharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\dtos\\donationdto\\createdonationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0F977B-04D0-46AB-B0AB-0D32099A64E4}|little_share_api\\little_share_api.csproj|solutionrelative:little_share_api\\dtos\\donationdto\\createdonationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NetworkController.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Controllers\\NetworkController.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Controllers\\NetworkController.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Controllers\\NetworkController.cs",
+              "RelativeToolTip": "little_share_api\\Controllers\\NetworkController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAiwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T13:37:57.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CampaignsController.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Controllers\\CampaignsController.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Controllers\\CampaignsController.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Controllers\\CampaignsController.cs",
+              "RelativeToolTip": "little_share_api\\Controllers\\CampaignsController.cs",
+              "ViewState": "AgIAAHECAAAAAAAAAAAmwIgCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:30:55.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Controllers\\ReportsController.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "little_share_api\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAwwJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:30:55.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RewardsController.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Controllers\\RewardsController.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Controllers\\RewardsController.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Controllers\\RewardsController.cs",
+              "RelativeToolTip": "little_share_api\\Controllers\\RewardsController.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAUwMYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T13:30:20.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Controllers\\UsersController.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "little_share_api\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAOsAAAAAAAAAAAAiwPoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:30:55.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "little_share_api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAmwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:30:55.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Donation.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\Donation.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Models\\Donation.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\Donation.cs",
+              "RelativeToolTip": "little_share_api\\Models\\Donation.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA0wA4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:30:55.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Reward.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\Reward.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Models\\Reward.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\Reward.cs",
+              "RelativeToolTip": "little_share_api\\Models\\Reward.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:57:34.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DonationsController.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Controllers\\DonationsController.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Controllers\\DonationsController.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Controllers\\DonationsController.cs",
+              "RelativeToolTip": "little_share_api\\Controllers\\DonationsController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T01:49:11.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CampaignService.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Service\\CampaignService\\CampaignService.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Service\\CampaignService\\CampaignService.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Service\\CampaignService\\CampaignService.cs",
+              "RelativeToolTip": "little_share_api\\Service\\CampaignService\\CampaignService.cs",
+              "ViewState": "AgIAAHcBAAAAAAAAAAAYwIoBAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:30:55.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegisterCampaignDto.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\DTOs\\CampaignDTO\\RegisterCampaignDto.cs",
+              "RelativeDocumentMoniker": "little_share_api\\DTOs\\CampaignDTO\\RegisterCampaignDto.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\DTOs\\CampaignDTO\\RegisterCampaignDto.cs",
+              "RelativeToolTip": "little_share_api\\DTOs\\CampaignDTO\\RegisterCampaignDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T08:52:40.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ICampaignService.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Service\\CampaignService\\ICampaignService.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Service\\CampaignService\\ICampaignService.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Service\\CampaignService\\ICampaignService.cs",
+              "RelativeToolTip": "little_share_api\\Service\\CampaignService\\ICampaignService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:50:56.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegisterCampaignResponseDto.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\DTOs\\CampaignDTO\\RegisterCampaignResponseDto.cs",
+              "RelativeDocumentMoniker": "little_share_api\\DTOs\\CampaignDTO\\RegisterCampaignResponseDto.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\DTOs\\CampaignDTO\\RegisterCampaignResponseDto.cs",
+              "RelativeToolTip": "little_share_api\\DTOs\\CampaignDTO\\RegisterCampaignResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T08:52:42.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegistrationByQRDto.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\DTOs\\CampaignDTO\\RegistrationByQRDto.cs",
+              "RelativeDocumentMoniker": "little_share_api\\DTOs\\CampaignDTO\\RegistrationByQRDto.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\DTOs\\CampaignDTO\\RegistrationByQRDto.cs",
+              "RelativeToolTip": "little_share_api\\DTOs\\CampaignDTO\\RegistrationByQRDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA0wA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:49:40.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RegistrationDetailDto.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\DTOs\\CampaignDTO\\RegistrationDetailDto.cs",
+              "RelativeDocumentMoniker": "little_share_api\\DTOs\\CampaignDTO\\RegistrationDetailDto.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\DTOs\\CampaignDTO\\RegistrationDetailDto.cs",
+              "RelativeToolTip": "little_share_api\\DTOs\\CampaignDTO\\RegistrationDetailDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T15:49:39.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CampaignRoleDto.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\DTOs\\CampaignDTO\\CampaignRoleDto.cs",
+              "RelativeDocumentMoniker": "little_share_api\\DTOs\\CampaignDTO\\CampaignRoleDto.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\DTOs\\CampaignDTO\\CampaignRoleDto.cs",
+              "RelativeToolTip": "little_share_api\\DTOs\\CampaignDTO\\CampaignRoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T08:52:34.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CampaignDetailDto.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\DTOs\\CampaignDTO\\CampaignDetailDto.cs",
+              "RelativeDocumentMoniker": "little_share_api\\DTOs\\CampaignDTO\\CampaignDetailDto.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\DTOs\\CampaignDTO\\CampaignDetailDto.cs",
+              "RelativeToolTip": "little_share_api\\DTOs\\CampaignDTO\\CampaignDetailDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T08:52:35.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateCampaignDto.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\DTOs\\CampaignDTO\\CreateCampaignDto.cs",
+              "RelativeDocumentMoniker": "little_share_api\\DTOs\\CampaignDTO\\CreateCampaignDto.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\DTOs\\CampaignDTO\\CreateCampaignDto.cs",
+              "RelativeToolTip": "little_share_api\\DTOs\\CampaignDTO\\CreateCampaignDto.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA0wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T08:02:27.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CampaignRegistration.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\CampaignRegistration.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Models\\CampaignRegistration.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\CampaignRegistration.cs",
+              "RelativeToolTip": "little_share_api\\Models\\CampaignRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:57:41.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RewardExchange.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\RewardExchange.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Models\\RewardExchange.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\RewardExchange.cs",
+              "RelativeToolTip": "little_share_api\\Models\\RewardExchange.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:57:33.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\User.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Models\\User.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\User.cs",
+              "RelativeToolTip": "little_share_api\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:30:55.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Program.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Program.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Program.cs",
+              "RelativeToolTip": "little_share_api\\Program.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAJoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:31:45.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CampaignRole.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\CampaignRole.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Models\\CampaignRole.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\CampaignRole.cs",
+              "RelativeToolTip": "little_share_api\\Models\\CampaignRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:57:42.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Campaign.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\Campaign.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Models\\Campaign.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\Campaign.cs",
+              "RelativeToolTip": "little_share_api\\Models\\Campaign.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAmwBUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:57:38.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\appsettings.json",
+              "RelativeDocumentMoniker": "little_share_api\\appsettings.json",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\appsettings.json",
+              "RelativeToolTip": "little_share_api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-11T07:30:55.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Service\\AuthService\\AuthService.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Service\\AuthService\\AuthService.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Service\\AuthService\\AuthService.cs",
+              "RelativeToolTip": "little_share_api\\Service\\AuthService\\AuthService.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAkwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T07:36:46.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\Notification.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Models\\Notification.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\Notification.cs",
+              "RelativeToolTip": "little_share_api\\Models\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:30:55.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Report.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\Report.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Models\\Report.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\Report.cs",
+              "RelativeToolTip": "little_share_api\\Models\\Report.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA4wBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:57:44.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ReportExpense.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\ReportExpense.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Models\\ReportExpense.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\ReportExpense.cs",
+              "RelativeToolTip": "little_share_api\\Models\\ReportExpense.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:57:35.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ReportImage.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\ReportImage.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Models\\ReportImage.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Models\\ReportImage.cs",
+              "RelativeToolTip": "little_share_api\\Models\\ReportImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:57:34.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IDonationService.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Service\\DonationService\\IDonationService.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Service\\DonationService\\IDonationService.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Service\\DonationService\\IDonationService.cs",
+              "RelativeToolTip": "little_share_api\\Service\\DonationService\\IDonationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:30:55.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DonationService.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Service\\DonationService\\DonationService.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Service\\DonationService\\DonationService.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Service\\DonationService\\DonationService.cs",
+              "RelativeToolTip": "little_share_api\\Service\\DonationService\\DonationService.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:30:55.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DonationDto.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\DTOs\\DonationDTO\\DonationDto.cs",
+              "RelativeDocumentMoniker": "little_share_api\\DTOs\\DonationDTO\\DonationDto.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\DTOs\\DonationDTO\\DonationDto.cs",
+              "RelativeToolTip": "little_share_api\\DTOs\\DonationDTO\\DonationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:30:55.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CreateDonationDto.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\DTOs\\DonationDTO\\CreateDonationDto.cs",
+              "RelativeDocumentMoniker": "little_share_api\\DTOs\\DonationDTO\\CreateDonationDto.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\DTOs\\DonationDTO\\CreateDonationDto.cs",
+              "RelativeToolTip": "little_share_api\\DTOs\\DonationDTO\\CreateDonationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:30:55.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Service\\NotificationService\\NotificationService.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Service\\NotificationService\\NotificationService.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Service\\NotificationService\\NotificationService.cs",
+              "RelativeToolTip": "little_share_api\\Service\\NotificationService\\NotificationService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:30:55.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "INotificationService.cs",
+              "DocumentMoniker": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Service\\NotificationService\\INotificationService.cs",
+              "RelativeDocumentMoniker": "little_share_api\\Service\\NotificationService\\INotificationService.cs",
+              "ToolTip": "E:\\UTE\\TECNA\\YEAR3.1\\CSharp\\little_share_web\\little_share_web\\little_share_web\\little_share_api 3\\little_share_api\\little_share_api\\Service\\NotificationService\\INotificationService.cs",
+              "RelativeToolTip": "little_share_api\\Service\\NotificationService\\INotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:30:55.405Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 70,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
